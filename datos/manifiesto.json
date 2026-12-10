@@ -1,0 +1,1928 @@
+{
+  "base": [
+    {
+      "archivo": "conjunto_01.csv",
+      "sha256": "3324b77585afc61d41b415b6bc7d1e0a556c026f461cc86912c9142f275dde3b",
+      "arranques": 2152,
+      "semilla": 2027,
+      "fallas": [
+        {
+          "t_falla": 1534,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1511,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1687,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1839,
+          "tipo": "F3",
+          "D": 16,
+          "inicio_deriva": 1823,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1890,
+          "tipo": "F4",
+          "D": 13,
+          "inicio_deriva": 1877,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1945,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1937,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2008,
+          "tipo": "F4",
+          "D": 29,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2072,
+          "tipo": "F1",
+          "D": 21,
+          "inicio_deriva": 2051,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2149,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 2141,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_02.csv",
+      "sha256": "52ec01a4415994b712cc64de019f2fdec8a678225c81ea9bc8b984845a506bd5",
+      "arranques": 2151,
+      "semilla": 2028,
+      "fallas": [
+        {
+          "t_falla": 1578,
+          "tipo": "F4",
+          "D": 6,
+          "inicio_deriva": 1572,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1762,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 1750,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1885,
+          "tipo": "F2",
+          "D": 15,
+          "inicio_deriva": 1870,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1936,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1910,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1991,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 1973,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F3",
+          "D": 13,
+          "inicio_deriva": 2028,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2096,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2078,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2150,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2125,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_03.csv",
+      "sha256": "f778a7ac309073fcb47a1e36d4b28c1084b3105e78830d78dd41fbef796ead9a",
+      "arranques": 2163,
+      "semilla": 2029,
+      "fallas": [
+        {
+          "t_falla": 1555,
+          "tipo": "F1",
+          "D": 11,
+          "inicio_deriva": 1544,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1686,
+          "tipo": "F4",
+          "D": 21,
+          "inicio_deriva": 1665,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1869,
+          "tipo": "F2",
+          "D": 22,
+          "inicio_deriva": 1847,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 6,
+          "inicio_deriva": 1914,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1973,
+          "tipo": "F3",
+          "D": 23,
+          "inicio_deriva": 1950,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2023,
+          "tipo": "F3",
+          "D": 21,
+          "inicio_deriva": 2002,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2093,
+          "tipo": "F3",
+          "D": 22,
+          "inicio_deriva": 2071,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2161,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 2143,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_04.csv",
+      "sha256": "245227a069fae523aea217575158b03cae5271d697e0bfb538143bad3a72db10",
+      "arranques": 2167,
+      "semilla": 2030,
+      "fallas": [
+        {
+          "t_falla": 1540,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 1526,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1800,
+          "tipo": "F1",
+          "D": 29,
+          "inicio_deriva": 1771,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1852,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1845,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 13,
+          "inicio_deriva": 1907,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1971,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 1945,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F2",
+          "D": 21,
+          "inicio_deriva": 2020,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2113,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2106,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2164,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 2142,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_05.csv",
+      "sha256": "ec052e25ed3128aca4a3ba0f8587a81a35fe9567e66781563ca5bc02d18de571",
+      "arranques": 2196,
+      "semilla": 2031,
+      "fallas": [
+        {
+          "t_falla": 1520,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 1498,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1761,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1747,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1882,
+          "tipo": "F3",
+          "D": 8,
+          "inicio_deriva": 1874,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1937,
+          "tipo": "F4",
+          "D": 10,
+          "inicio_deriva": 1927,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1987,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2064,
+          "tipo": "F1",
+          "D": 17,
+          "inicio_deriva": 2047,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2121,
+          "tipo": "F2",
+          "D": 18,
+          "inicio_deriva": 2103,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2194,
+          "tipo": "F3",
+          "D": 27,
+          "inicio_deriva": 2167,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_06.csv",
+      "sha256": "4fc74539ef62cb4d2fd8448b458a53488fe85ae8a3da7b6132a09ff10c74ffcf",
+      "arranques": 2171,
+      "semilla": 2032,
+      "fallas": [
+        {
+          "t_falla": 1522,
+          "tipo": "F3",
+          "D": 14,
+          "inicio_deriva": 1508,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1793,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 1769,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1854,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1824,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1910,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 1890,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1964,
+          "tipo": "F3",
+          "D": 9,
+          "inicio_deriva": 1955,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2042,
+          "tipo": "F1",
+          "D": 8,
+          "inicio_deriva": 2034,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2104,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 2092,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F4",
+          "D": 16,
+          "inicio_deriva": 2138,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_07.csv",
+      "sha256": "77a07b7209ff11d6e0f4d008781f215241d6b597d35f700e1ef2b627c8637953",
+      "arranques": 2213,
+      "semilla": 2033,
+      "fallas": [
+        {
+          "t_falla": 1685,
+          "tipo": "F4",
+          "D": 24,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1817,
+          "tipo": "F4",
+          "D": 27,
+          "inicio_deriva": 1790,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 5,
+          "inicio_deriva": 1894,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1974,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1951,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2028,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 2008,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2097,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 2073,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F3",
+          "D": 26,
+          "inicio_deriva": 2128,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2207,
+          "tipo": "F3",
+          "D": 24,
+          "inicio_deriva": 2183,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_08.csv",
+      "sha256": "990534aefc26c5ca2703a6b6aeac6269dbd3554009223fd752eb06b20a304f14",
+      "arranques": 2174,
+      "semilla": 2034,
+      "fallas": [
+        {
+          "t_falla": 1526,
+          "tipo": "F2",
+          "D": 8,
+          "inicio_deriva": 1518,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1602,
+          "tipo": "F1",
+          "D": 13,
+          "inicio_deriva": 1589,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1868,
+          "tipo": "F2",
+          "D": 5,
+          "inicio_deriva": 1863,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1921,
+          "tipo": "F4",
+          "D": 19,
+          "inicio_deriva": 1902,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1983,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 1958,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2039,
+          "tipo": "F4",
+          "D": 15,
+          "inicio_deriva": 2024,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2090,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2083,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2147,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2129,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_09.csv",
+      "sha256": "a9aaf33366dbd8877aa812c84d6bf12d50b8ff13e09ad8adefb9da597d895b37",
+      "arranques": 2251,
+      "semilla": 2035,
+      "fallas": [
+        {
+          "t_falla": 1638,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1608,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1787,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1780,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1930,
+          "tipo": "F4",
+          "D": 7,
+          "inicio_deriva": 1923,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1982,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 1964,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2049,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 2035,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2126,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 2100,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2188,
+          "tipo": "F3",
+          "D": 12,
+          "inicio_deriva": 2176,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2241,
+          "tipo": "F1",
+          "D": 7,
+          "inicio_deriva": 2234,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_10.csv",
+      "sha256": "50959bd6eccd806337c7c55fe9584e352b785ee6bf67f8cc5afd60b9c29d80de",
+      "arranques": 2164,
+      "semilla": 2036,
+      "fallas": [
+        {
+          "t_falla": 1599,
+          "tipo": "F4",
+          "D": 5,
+          "inicio_deriva": 1594,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1748,
+          "tipo": "F1",
+          "D": 20,
+          "inicio_deriva": 1728,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1846,
+          "tipo": "F3",
+          "D": 25,
+          "inicio_deriva": 1821,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1885,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1986,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1960,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2040,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2015,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2094,
+          "tipo": "F2",
+          "D": 9,
+          "inicio_deriva": 2085,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2160,
+          "tipo": "F1",
+          "D": 9,
+          "inicio_deriva": 2151,
+          "tramo": "prueba"
+        }
+      ]
+    }
+  ],
+  "deriva_mitad": [
+    {
+      "archivo": "conjunto_01.csv",
+      "sha256": "3fee3d56468674bcc8fb5cfef0df9a4d65ebe688cb95abba6c313c33f836ed90",
+      "arranques": 2152,
+      "semilla": 2027,
+      "fallas": [
+        {
+          "t_falla": 1534,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1511,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1687,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1839,
+          "tipo": "F3",
+          "D": 16,
+          "inicio_deriva": 1823,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1890,
+          "tipo": "F4",
+          "D": 13,
+          "inicio_deriva": 1877,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1945,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1937,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2008,
+          "tipo": "F4",
+          "D": 29,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2072,
+          "tipo": "F1",
+          "D": 21,
+          "inicio_deriva": 2051,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2149,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 2141,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_02.csv",
+      "sha256": "23808d6d1c0b0a3f7919c743bf4276e12398e72fcdef570bf9d998975bb3995d",
+      "arranques": 2151,
+      "semilla": 2028,
+      "fallas": [
+        {
+          "t_falla": 1578,
+          "tipo": "F4",
+          "D": 6,
+          "inicio_deriva": 1572,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1762,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 1750,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1885,
+          "tipo": "F2",
+          "D": 15,
+          "inicio_deriva": 1870,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1936,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1910,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1991,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 1973,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F3",
+          "D": 13,
+          "inicio_deriva": 2028,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2096,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2078,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2150,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2125,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_03.csv",
+      "sha256": "a59201bdef261307a510c2996b803a64403d41b37c86a06b8f0ac3e72a6952f5",
+      "arranques": 2163,
+      "semilla": 2029,
+      "fallas": [
+        {
+          "t_falla": 1555,
+          "tipo": "F1",
+          "D": 11,
+          "inicio_deriva": 1544,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1686,
+          "tipo": "F4",
+          "D": 21,
+          "inicio_deriva": 1665,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1869,
+          "tipo": "F2",
+          "D": 22,
+          "inicio_deriva": 1847,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 6,
+          "inicio_deriva": 1914,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1973,
+          "tipo": "F3",
+          "D": 23,
+          "inicio_deriva": 1950,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2023,
+          "tipo": "F3",
+          "D": 21,
+          "inicio_deriva": 2002,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2093,
+          "tipo": "F3",
+          "D": 22,
+          "inicio_deriva": 2071,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2161,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 2143,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_04.csv",
+      "sha256": "fe39207ea78726c152ef322f5ebc12cc21b30b75278c3115fac06fa3c1201792",
+      "arranques": 2167,
+      "semilla": 2030,
+      "fallas": [
+        {
+          "t_falla": 1540,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 1526,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1800,
+          "tipo": "F1",
+          "D": 29,
+          "inicio_deriva": 1771,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1852,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1845,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 13,
+          "inicio_deriva": 1907,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1971,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 1945,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F2",
+          "D": 21,
+          "inicio_deriva": 2020,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2113,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2106,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2164,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 2142,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_05.csv",
+      "sha256": "27e2de093d4e015df52ecc014e3fe6d064503d1ba4d988474063be9d893514a9",
+      "arranques": 2196,
+      "semilla": 2031,
+      "fallas": [
+        {
+          "t_falla": 1520,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 1498,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1761,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1747,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1882,
+          "tipo": "F3",
+          "D": 8,
+          "inicio_deriva": 1874,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1937,
+          "tipo": "F4",
+          "D": 10,
+          "inicio_deriva": 1927,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1987,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2064,
+          "tipo": "F1",
+          "D": 17,
+          "inicio_deriva": 2047,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2121,
+          "tipo": "F2",
+          "D": 18,
+          "inicio_deriva": 2103,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2194,
+          "tipo": "F3",
+          "D": 27,
+          "inicio_deriva": 2167,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_06.csv",
+      "sha256": "459c4bb15dd62f0f13d650599540af2513d4b0c1144cce661d72b28354c29e4f",
+      "arranques": 2171,
+      "semilla": 2032,
+      "fallas": [
+        {
+          "t_falla": 1522,
+          "tipo": "F3",
+          "D": 14,
+          "inicio_deriva": 1508,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1793,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 1769,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1854,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1824,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1910,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 1890,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1964,
+          "tipo": "F3",
+          "D": 9,
+          "inicio_deriva": 1955,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2042,
+          "tipo": "F1",
+          "D": 8,
+          "inicio_deriva": 2034,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2104,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 2092,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F4",
+          "D": 16,
+          "inicio_deriva": 2138,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_07.csv",
+      "sha256": "ff6cdb201b5cd8db5853a71b0c0efa79982ad775afce28f7a374430edfad4a77",
+      "arranques": 2213,
+      "semilla": 2033,
+      "fallas": [
+        {
+          "t_falla": 1685,
+          "tipo": "F4",
+          "D": 24,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1817,
+          "tipo": "F4",
+          "D": 27,
+          "inicio_deriva": 1790,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 5,
+          "inicio_deriva": 1894,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1974,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1951,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2028,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 2008,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2097,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 2073,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F3",
+          "D": 26,
+          "inicio_deriva": 2128,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2207,
+          "tipo": "F3",
+          "D": 24,
+          "inicio_deriva": 2183,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_08.csv",
+      "sha256": "c212e06d366e3c1cc704c3c35c098f624112f743fece8adfc8dfccedce285b98",
+      "arranques": 2174,
+      "semilla": 2034,
+      "fallas": [
+        {
+          "t_falla": 1526,
+          "tipo": "F2",
+          "D": 8,
+          "inicio_deriva": 1518,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1602,
+          "tipo": "F1",
+          "D": 13,
+          "inicio_deriva": 1589,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1868,
+          "tipo": "F2",
+          "D": 5,
+          "inicio_deriva": 1863,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1921,
+          "tipo": "F4",
+          "D": 19,
+          "inicio_deriva": 1902,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1983,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 1958,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2039,
+          "tipo": "F4",
+          "D": 15,
+          "inicio_deriva": 2024,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2090,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2083,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2147,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2129,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_09.csv",
+      "sha256": "80225a537079718258c58b84d29e03edad370cba1c633d71e8bba2bec5e1ede9",
+      "arranques": 2251,
+      "semilla": 2035,
+      "fallas": [
+        {
+          "t_falla": 1638,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1608,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1787,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1780,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1930,
+          "tipo": "F4",
+          "D": 7,
+          "inicio_deriva": 1923,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1982,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 1964,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2049,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 2035,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2126,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 2100,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2188,
+          "tipo": "F3",
+          "D": 12,
+          "inicio_deriva": 2176,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2241,
+          "tipo": "F1",
+          "D": 7,
+          "inicio_deriva": 2234,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_10.csv",
+      "sha256": "cc5a56d471b0efe9ade19c2e602ba8cc718471c6c6796688e5142234d6275ec9",
+      "arranques": 2164,
+      "semilla": 2036,
+      "fallas": [
+        {
+          "t_falla": 1599,
+          "tipo": "F4",
+          "D": 5,
+          "inicio_deriva": 1594,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1748,
+          "tipo": "F1",
+          "D": 20,
+          "inicio_deriva": 1728,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1846,
+          "tipo": "F3",
+          "D": 25,
+          "inicio_deriva": 1821,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1885,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1986,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1960,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2040,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2015,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2094,
+          "tipo": "F2",
+          "D": 9,
+          "inicio_deriva": 2085,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2160,
+          "tipo": "F1",
+          "D": 9,
+          "inicio_deriva": 2151,
+          "tramo": "prueba"
+        }
+      ]
+    }
+  ],
+  "ruido_doble": [
+    {
+      "archivo": "conjunto_01.csv",
+      "sha256": "529e1debc792085602e5e1d7b1a5c7da89d126001cd4fa91898188338a0a313e",
+      "arranques": 2152,
+      "semilla": 2027,
+      "fallas": [
+        {
+          "t_falla": 1534,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1511,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1687,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1839,
+          "tipo": "F3",
+          "D": 16,
+          "inicio_deriva": 1823,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1890,
+          "tipo": "F4",
+          "D": 13,
+          "inicio_deriva": 1877,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1945,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1937,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2008,
+          "tipo": "F4",
+          "D": 29,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2072,
+          "tipo": "F1",
+          "D": 21,
+          "inicio_deriva": 2051,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2149,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 2141,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_02.csv",
+      "sha256": "a634932c61cd51ca2a8b32570d7796612fda515829e401a702e63757cf0045bd",
+      "arranques": 2151,
+      "semilla": 2028,
+      "fallas": [
+        {
+          "t_falla": 1578,
+          "tipo": "F4",
+          "D": 6,
+          "inicio_deriva": 1572,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1762,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 1750,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1885,
+          "tipo": "F2",
+          "D": 15,
+          "inicio_deriva": 1870,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1936,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1910,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1991,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 1973,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F3",
+          "D": 13,
+          "inicio_deriva": 2028,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2096,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2078,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2150,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2125,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_03.csv",
+      "sha256": "08beec4cc781d2c2e3c05028c2f613a38b4e268151da6991b70679045c967cb5",
+      "arranques": 2163,
+      "semilla": 2029,
+      "fallas": [
+        {
+          "t_falla": 1555,
+          "tipo": "F1",
+          "D": 11,
+          "inicio_deriva": 1544,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1686,
+          "tipo": "F4",
+          "D": 21,
+          "inicio_deriva": 1665,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1869,
+          "tipo": "F2",
+          "D": 22,
+          "inicio_deriva": 1847,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 6,
+          "inicio_deriva": 1914,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1973,
+          "tipo": "F3",
+          "D": 23,
+          "inicio_deriva": 1950,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2023,
+          "tipo": "F3",
+          "D": 21,
+          "inicio_deriva": 2002,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2093,
+          "tipo": "F3",
+          "D": 22,
+          "inicio_deriva": 2071,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2161,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 2143,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_04.csv",
+      "sha256": "e156fc5376bca747268baf4c7f3ce3534c01ac134cfc696cf9bfa64438029f5c",
+      "arranques": 2167,
+      "semilla": 2030,
+      "fallas": [
+        {
+          "t_falla": 1540,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 1526,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1800,
+          "tipo": "F1",
+          "D": 29,
+          "inicio_deriva": 1771,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1852,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1845,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1920,
+          "tipo": "F2",
+          "D": 13,
+          "inicio_deriva": 1907,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1971,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 1945,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2041,
+          "tipo": "F2",
+          "D": 21,
+          "inicio_deriva": 2020,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2113,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2106,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2164,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 2142,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_05.csv",
+      "sha256": "881e99e571eeaca76c29c5435cc0bc179b6ba4e462f2c1319bca3700f774b693",
+      "arranques": 2196,
+      "semilla": 2031,
+      "fallas": [
+        {
+          "t_falla": 1520,
+          "tipo": "F4",
+          "D": 22,
+          "inicio_deriva": 1498,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1761,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1747,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1882,
+          "tipo": "F3",
+          "D": 8,
+          "inicio_deriva": 1874,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1937,
+          "tipo": "F4",
+          "D": 10,
+          "inicio_deriva": 1927,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1987,
+          "tipo": "F4",
+          "D": 8,
+          "inicio_deriva": 1979,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2064,
+          "tipo": "F1",
+          "D": 17,
+          "inicio_deriva": 2047,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2121,
+          "tipo": "F2",
+          "D": 18,
+          "inicio_deriva": 2103,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2194,
+          "tipo": "F3",
+          "D": 27,
+          "inicio_deriva": 2167,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_06.csv",
+      "sha256": "399101d1bb2a184cd72ce4b1f9094ac650810b4a59f6a75d5e652c987334fbf3",
+      "arranques": 2171,
+      "semilla": 2032,
+      "fallas": [
+        {
+          "t_falla": 1522,
+          "tipo": "F3",
+          "D": 14,
+          "inicio_deriva": 1508,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1793,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 1769,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1854,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1824,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1910,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 1890,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1964,
+          "tipo": "F3",
+          "D": 9,
+          "inicio_deriva": 1955,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2042,
+          "tipo": "F1",
+          "D": 8,
+          "inicio_deriva": 2034,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2104,
+          "tipo": "F2",
+          "D": 12,
+          "inicio_deriva": 2092,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F4",
+          "D": 16,
+          "inicio_deriva": 2138,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_07.csv",
+      "sha256": "e1c64ec2581382733c4edeccf00f61c85a4ab4712290a4ffa41b5c194274cc28",
+      "arranques": 2213,
+      "semilla": 2033,
+      "fallas": [
+        {
+          "t_falla": 1685,
+          "tipo": "F4",
+          "D": 24,
+          "inicio_deriva": 1661,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1817,
+          "tipo": "F4",
+          "D": 27,
+          "inicio_deriva": 1790,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 5,
+          "inicio_deriva": 1894,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1974,
+          "tipo": "F4",
+          "D": 23,
+          "inicio_deriva": 1951,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2028,
+          "tipo": "F2",
+          "D": 20,
+          "inicio_deriva": 2008,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2097,
+          "tipo": "F1",
+          "D": 24,
+          "inicio_deriva": 2073,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2154,
+          "tipo": "F3",
+          "D": 26,
+          "inicio_deriva": 2128,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2207,
+          "tipo": "F3",
+          "D": 24,
+          "inicio_deriva": 2183,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_08.csv",
+      "sha256": "08ec4cb15ac2f55163670eca3231bb879b42ded55708f795b3cf87623b3e3aed",
+      "arranques": 2174,
+      "semilla": 2034,
+      "fallas": [
+        {
+          "t_falla": 1526,
+          "tipo": "F2",
+          "D": 8,
+          "inicio_deriva": 1518,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1602,
+          "tipo": "F1",
+          "D": 13,
+          "inicio_deriva": 1589,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1868,
+          "tipo": "F2",
+          "D": 5,
+          "inicio_deriva": 1863,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1921,
+          "tipo": "F4",
+          "D": 19,
+          "inicio_deriva": 1902,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1983,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 1958,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2039,
+          "tipo": "F4",
+          "D": 15,
+          "inicio_deriva": 2024,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2090,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 2083,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2147,
+          "tipo": "F3",
+          "D": 18,
+          "inicio_deriva": 2129,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_09.csv",
+      "sha256": "364dec2d0fcff38f2fd0db5245b8acfe751513aa60482ab87e188f04a7dc1328",
+      "arranques": 2251,
+      "semilla": 2035,
+      "fallas": [
+        {
+          "t_falla": 1638,
+          "tipo": "F2",
+          "D": 30,
+          "inicio_deriva": 1608,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1787,
+          "tipo": "F2",
+          "D": 7,
+          "inicio_deriva": 1780,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1930,
+          "tipo": "F4",
+          "D": 7,
+          "inicio_deriva": 1923,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1982,
+          "tipo": "F1",
+          "D": 18,
+          "inicio_deriva": 1964,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2049,
+          "tipo": "F4",
+          "D": 14,
+          "inicio_deriva": 2035,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2126,
+          "tipo": "F1",
+          "D": 26,
+          "inicio_deriva": 2100,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2188,
+          "tipo": "F3",
+          "D": 12,
+          "inicio_deriva": 2176,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2241,
+          "tipo": "F1",
+          "D": 7,
+          "inicio_deriva": 2234,
+          "tramo": "prueba"
+        }
+      ]
+    },
+    {
+      "archivo": "conjunto_10.csv",
+      "sha256": "0ad99a1daab4b653387da693873eb1076c8aaa4f14ab4a8071a04a2b82fcaf50",
+      "arranques": 2164,
+      "semilla": 2036,
+      "fallas": [
+        {
+          "t_falla": 1599,
+          "tipo": "F4",
+          "D": 5,
+          "inicio_deriva": 1594,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1748,
+          "tipo": "F1",
+          "D": 20,
+          "inicio_deriva": 1728,
+          "tramo": "validacion"
+        },
+        {
+          "t_falla": 1846,
+          "tipo": "F3",
+          "D": 25,
+          "inicio_deriva": 1821,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1899,
+          "tipo": "F1",
+          "D": 14,
+          "inicio_deriva": 1885,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 1986,
+          "tipo": "F4",
+          "D": 26,
+          "inicio_deriva": 1960,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2040,
+          "tipo": "F1",
+          "D": 25,
+          "inicio_deriva": 2015,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2094,
+          "tipo": "F2",
+          "D": 9,
+          "inicio_deriva": 2085,
+          "tramo": "prueba"
+        },
+        {
+          "t_falla": 2160,
+          "tipo": "F1",
+          "D": 9,
+          "inicio_deriva": 2151,
+          "tramo": "prueba"
+        }
+      ]
+    }
+  ]
+}

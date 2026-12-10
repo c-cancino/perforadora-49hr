@@ -1,0 +1,115 @@
+{
+  "etapa": "e3_verificar",
+  "fecha": "20261210-202101",
+  "commit": "sin_git",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "simulador": "1.0"
+  },
+  "resultados": {
+    "aprobado": true,
+    "chequeos": [
+      {
+        "chequeo": "Arranques por conjunto del orden de 2200",
+        "aprobado": true,
+        "detalle": "min=2151 max=2251"
+      },
+      {
+        "chequeo": "Entre 4 y 8 arranques por día",
+        "aprobado": true,
+        "detalle": "rango=4-8"
+      },
+      {
+        "chequeo": "Fallas por tramo: 0 / 2 / 6",
+        "aprobado": true,
+        "detalle": ""
+      },
+      {
+        "chequeo": "Tipos equilibrados en prueba (15 por tipo)",
+        "aprobado": true,
+        "detalle": "{'F3': 15, 'F4': 15, 'F1': 15, 'F2': 15}"
+      },
+      {
+        "chequeo": "Duración de la deriva entre 5 y 30",
+        "aprobado": true,
+        "detalle": "rango=5-30"
+      },
+      {
+        "chequeo": "Episodios sin superposición",
+        "aprobado": true,
+        "detalle": ""
+      },
+      {
+        "chequeo": "Deriva y ventana H=20 dentro del tramo de su falla",
+        "aprobado": true,
+        "detalle": ""
+      },
+      {
+        "chequeo": "Hierro y viscosidad cambian solo con un nuevo análisis",
+        "aprobado": true,
+        "detalle": "cambios=43, análisis=44, horas=5387"
+      },
+      {
+        "chequeo": "Series sanas estables en entrenamiento (sin tendencia)",
+        "aprobado": true,
+        "detalle": ""
+      },
+      {
+        "chequeo": "Variables de la firma se desvían al final (> 2 desv. est.)",
+        "aprobado": true,
+        "detalle": "{'F1': 2.53, 'F2': 5.74, 'F3': 6.36, 'F4': 3.32}"
+      },
+      {
+        "chequeo": "Variables fuera de la firma no se desvían (< 1 desv. est.)",
+        "aprobado": true,
+        "detalle": "{'F1': 0.56, 'F2': 0.64, 'F3': 0.53, 'F4': 0.66}"
+      },
+      {
+        "chequeo": "Derivas progresivas: |desviación| final > |desviación| en la primera mitad",
+        "aprobado": true,
+        "detalle": "100.00% de los episodios"
+      },
+      {
+        "chequeo": "Velocidad RMS sana en zona A/B de ISO 20816-3 (≈1,4–2,8 mm/s)",
+        "aprobado": true,
+        "detalle": "p5=1.54 p50=1.80 p95=2.09"
+      },
+      {
+        "chequeo": "En la falla F2 la velocidad alcanza la zona C (> 2,8 mm/s) en promedio",
+        "aprobado": true,
+        "detalle": "media=2.86"
+      },
+      {
+        "chequeo": "Hierro sano del orden de 10–30 ppm",
+        "aprobado": true,
+        "detalle": "media sana=18.0, en falla F3=19.2"
+      },
+      {
+        "chequeo": "Corriente de arranque depende del voltaje en barras",
+        "aprobado": true,
+        "detalle": "r=0.40"
+      },
+      {
+        "chequeo": "Temperatura de devanados depende de la de la sala",
+        "aprobado": true,
+        "detalle": "r=0.91"
+      },
+      {
+        "chequeo": "Escenario deriva_mitad: mismas fallas y arranques que el base",
+        "aprobado": true,
+        "detalle": ""
+      },
+      {
+        "chequeo": "Escenario ruido_doble: mismas fallas y arranques que el base",
+        "aprobado": true,
+        "detalle": ""
+      }
+    ]
+  }
+}

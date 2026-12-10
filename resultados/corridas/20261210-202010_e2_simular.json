@@ -1,0 +1,220 @@
+{
+  "etapa": "e2_simular",
+  "fecha": "20261210-202010",
+  "commit": "sin_git",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "version": "1.0",
+    "experimento": {
+      "R": 10,
+      "semilla_base": 2026,
+      "semilla_tipos": 49
+    },
+    "operacion": {
+      "dias": 365,
+      "arranques_por_dia": [
+        4,
+        8
+      ],
+      "horas_por_arranque": [
+        1.5,
+        3.5
+      ],
+      "horas_entre_laboratorios": 125
+    },
+    "particion": {
+      "entrenamiento": [
+        1,
+        8
+      ],
+      "validacion": [
+        9,
+        10
+      ],
+      "prueba": [
+        11,
+        12
+      ]
+    },
+    "fallas": {
+      "por_tramo": {
+        "entrenamiento": 0,
+        "validacion": 2,
+        "prueba": 6
+      },
+      "tipos": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "deriva_arranques": [
+        5,
+        30
+      ],
+      "forma_deriva": 2.0,
+      "separacion_minima": 50,
+      "margen_inicio_tramo": 35,
+      "retardo_hierro": 5
+    },
+    "variables": {
+      "voltaje_barras": {
+        "unidad": "V",
+        "nominal": 4160.0,
+        "ar": [
+          0.7,
+          25.0
+        ]
+      },
+      "temp_sala": {
+        "unidad": "°C",
+        "nominal": 24.0,
+        "amplitud_estacional": 6.0,
+        "ar": [
+          0.8,
+          1.0
+        ]
+      },
+      "corriente_arranque": {
+        "unidad": "A",
+        "nominal": 2400.0,
+        "ar": [
+          0.5,
+          40.0
+        ]
+      },
+      "temp_devanados": {
+        "unidad": "°C",
+        "base": 45.0,
+        "coef_sala": 0.9,
+        "ar": [
+          0.6,
+          1.5
+        ]
+      },
+      "temp_aceite": {
+        "unidad": "°C",
+        "base": 48.0,
+        "coef_sala": 0.4,
+        "ar": [
+          0.7,
+          1.0
+        ]
+      },
+      "presion_aceite": {
+        "unidad": "kPa",
+        "nominal": 310.0,
+        "coef_temp_aceite": -0.5,
+        "ar": [
+          0.6,
+          6.0
+        ]
+      },
+      "vel_rms_motor": {
+        "unidad": "mm/s",
+        "nominal": 1.8,
+        "ar_log": [
+          0.5,
+          0.08
+        ]
+      },
+      "acel_rms_caja": {
+        "unidad": "g",
+        "nominal": 0.45,
+        "ar_log": [
+          0.5,
+          0.1
+        ]
+      },
+      "hierro_aceite": {
+        "unidad": "ppm",
+        "nominal": 18.0,
+        "sd": 2.0
+      },
+      "viscosidad_40": {
+        "unidad": "cSt",
+        "nominal": 220.0,
+        "sd_relativa": 0.015
+      }
+    },
+    "firmas": {
+      "F1": {
+        "corriente_arranque": 4.0,
+        "temp_devanados": 4.0
+      },
+      "F2": {
+        "vel_rms_motor": 5.0
+      },
+      "F3": {
+        "acel_rms_caja": 5.0,
+        "hierro_aceite_ppm": 15.0
+      },
+      "F4": {
+        "temp_aceite": 4.0,
+        "presion_aceite": -4.0,
+        "viscosidad_relativa": -0.08
+      }
+    },
+    "escenarios": {
+      "base": {
+        "magnitud": 1.0,
+        "ruido": 1.0
+      },
+      "deriva_mitad": {
+        "magnitud": 0.5,
+        "ruido": 1.0
+      },
+      "ruido_doble": {
+        "magnitud": 1.0,
+        "ruido": 2.0
+      }
+    }
+  },
+  "resultados": {
+    "manifiesto": "datos/manifiesto.json",
+    "hashes": {
+      "base": [
+        "3324b77585afc61d41b415b6bc7d1e0a556c026f461cc86912c9142f275dde3b",
+        "52ec01a4415994b712cc64de019f2fdec8a678225c81ea9bc8b984845a506bd5",
+        "f778a7ac309073fcb47a1e36d4b28c1084b3105e78830d78dd41fbef796ead9a",
+        "245227a069fae523aea217575158b03cae5271d697e0bfb538143bad3a72db10",
+        "ec052e25ed3128aca4a3ba0f8587a81a35fe9567e66781563ca5bc02d18de571",
+        "4fc74539ef62cb4d2fd8448b458a53488fe85ae8a3da7b6132a09ff10c74ffcf",
+        "77a07b7209ff11d6e0f4d008781f215241d6b597d35f700e1ef2b627c8637953",
+        "990534aefc26c5ca2703a6b6aeac6269dbd3554009223fd752eb06b20a304f14",
+        "a9aaf33366dbd8877aa812c84d6bf12d50b8ff13e09ad8adefb9da597d895b37",
+        "50959bd6eccd806337c7c55fe9584e352b785ee6bf67f8cc5afd60b9c29d80de"
+      ],
+      "deriva_mitad": [
+        "3fee3d56468674bcc8fb5cfef0df9a4d65ebe688cb95abba6c313c33f836ed90",
+        "23808d6d1c0b0a3f7919c743bf4276e12398e72fcdef570bf9d998975bb3995d",
+        "a59201bdef261307a510c2996b803a64403d41b37c86a06b8f0ac3e72a6952f5",
+        "fe39207ea78726c152ef322f5ebc12cc21b30b75278c3115fac06fa3c1201792",
+        "27e2de093d4e015df52ecc014e3fe6d064503d1ba4d988474063be9d893514a9",
+        "459c4bb15dd62f0f13d650599540af2513d4b0c1144cce661d72b28354c29e4f",
+        "ff6cdb201b5cd8db5853a71b0c0efa79982ad775afce28f7a374430edfad4a77",
+        "c212e06d366e3c1cc704c3c35c098f624112f743fece8adfc8dfccedce285b98",
+        "80225a537079718258c58b84d29e03edad370cba1c633d71e8bba2bec5e1ede9",
+        "cc5a56d471b0efe9ade19c2e602ba8cc718471c6c6796688e5142234d6275ec9"
+      ],
+      "ruido_doble": [
+        "529e1debc792085602e5e1d7b1a5c7da89d126001cd4fa91898188338a0a313e",
+        "a634932c61cd51ca2a8b32570d7796612fda515829e401a702e63757cf0045bd",
+        "08beec4cc781d2c2e3c05028c2f613a38b4e268151da6991b70679045c967cb5",
+        "e156fc5376bca747268baf4c7f3ce3534c01ac134cfc696cf9bfa64438029f5c",
+        "881e99e571eeaca76c29c5435cc0bc179b6ba4e462f2c1319bca3700f774b693",
+        "399101d1bb2a184cd72ce4b1f9094ac650810b4a59f6a75d5e652c987334fbf3",
+        "e1c64ec2581382733c4edeccf00f61c85a4ab4712290a4ffa41b5c194274cc28",
+        "08ec4cb15ac2f55163670eca3231bb879b42ded55708f795b3cf87623b3e3aed",
+        "364dec2d0fcff38f2fd0db5245b8acfe751513aa60482ab87e188f04a7dc1328",
+        "0ad99a1daab4b653387da693873eb1076c8aaa4f14ab4a8071a04a2b82fcaf50"
+      ]
+    }
+  }
+}
