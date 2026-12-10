@@ -1,0 +1,175 @@
+{
+  "elegida": {
+    "config": {
+      "batch_size": 64,
+      "modo": "full",
+      "contexto": 60,
+      "lr": 1e-06,
+      "pasos": 1000
+    },
+    "crps_validacion": 0.39222446103662095,
+    "seg_ajuste": 53.0,
+    "seg_total": 53.2,
+    "detalle": {
+      "batch_size": 64,
+      "modo": "full",
+      "contexto": 60,
+      "lr": 1e-06,
+      "pasos": 1000
+    }
+  },
+  "todas": [
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 3e-05,
+        "pasos": 500
+      },
+      "crps_validacion": 0.4042897989698153,
+      "seg_ajuste": 35.5,
+      "seg_total": 35.7,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 3e-05,
+        "pasos": 500
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 1e-05,
+        "pasos": 500
+      },
+      "crps_validacion": 0.4007017260532363,
+      "seg_ajuste": 29.4,
+      "seg_total": 29.6,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 1e-05,
+        "pasos": 500
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 1e-05,
+        "pasos": 200
+      },
+      "crps_validacion": 0.39938908077082536,
+      "seg_ajuste": 12.5,
+      "seg_total": 12.7,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 1e-05,
+        "pasos": 200
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 3e-05,
+        "pasos": 1000
+      },
+      "crps_validacion": 0.4586761516933772,
+      "seg_ajuste": 45.1,
+      "seg_total": 45.3,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 30,
+        "lr": 3e-05,
+        "pasos": 1000
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 3e-05,
+        "pasos": 1000
+      },
+      "crps_validacion": 0.45699904166437105,
+      "seg_ajuste": 37.7,
+      "seg_total": 37.9,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 3e-05,
+        "pasos": 1000
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 1e-06,
+        "pasos": 200
+      },
+      "crps_validacion": 0.3987602355225627,
+      "seg_ajuste": 15.6,
+      "seg_total": 15.8,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 1e-06,
+        "pasos": 200
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 1e-06,
+        "pasos": 1000
+      },
+      "crps_validacion": 0.39222446103662095,
+      "seg_ajuste": 53.0,
+      "seg_total": 53.2,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 60,
+        "lr": 1e-06,
+        "pasos": 1000
+      }
+    },
+    {
+      "config": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 120,
+        "lr": 1e-06,
+        "pasos": 200
+      },
+      "crps_validacion": 0.3949854672205585,
+      "seg_ajuste": 13.7,
+      "seg_total": 14.0,
+      "detalle": {
+        "batch_size": 64,
+        "modo": "full",
+        "contexto": 120,
+        "lr": 1e-06,
+        "pasos": 200
+      }
+    }
+  ]
+}

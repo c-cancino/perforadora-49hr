@@ -1,0 +1,116 @@
+{
+  "etapa": "e7_analizar",
+  "fecha": "20261210-204449",
+  "commit": "80b9b9060f71d463dafb1558235af79369401e97",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "configuraciones_por_modelo": 8,
+    "semilla_busqueda": 7,
+    "conjunto_busqueda": 1,
+    "semilla_entrenamiento_base": 1000,
+    "horizontes": [
+      5,
+      10,
+      20
+    ],
+    "horizonte_principal": 10,
+    "alfa": 0.05,
+    "bootstrap": 10000
+  },
+  "resultados": {
+    "contraste": [
+      {
+        "modelo": "chronos2",
+        "fallas_pareadas": 60,
+        "tfn_modelo": 0.75,
+        "tfn_arima": 0.3833333333333333,
+        "solo_modelo": 0,
+        "solo_arima": 22,
+        "ambos": 15,
+        "ninguno": 23,
+        "p_valor": 4.76837158203125e-07,
+        "diferencia": 0.36666666666666664,
+        "ic95_inf": 0.21666666666666667,
+        "ic95_sup": 0.5166666666666667,
+        "p_holm": 1.430511474609375e-06,
+        "significativa": true,
+        "menor_tfn_que_arima": false,
+        "apoya_hipotesis": false
+      },
+      {
+        "modelo": "deepar",
+        "fallas_pareadas": 60,
+        "tfn_modelo": 0.16666666666666663,
+        "tfn_arima": 0.3833333333333333,
+        "solo_modelo": 14,
+        "solo_arima": 1,
+        "ambos": 36,
+        "ninguno": 9,
+        "p_valor": 0.0009765625,
+        "diferencia": -0.21666666666666667,
+        "ic95_inf": -0.36666666666666664,
+        "ic95_sup": -0.06666666666666667,
+        "p_holm": 0.001953125,
+        "significativa": true,
+        "menor_tfn_que_arima": true,
+        "apoya_hipotesis": true
+      },
+      {
+        "modelo": "tft",
+        "fallas_pareadas": 60,
+        "tfn_modelo": 0.21666666666666667,
+        "tfn_arima": 0.3833333333333333,
+        "solo_modelo": 10,
+        "solo_arima": 0,
+        "ambos": 37,
+        "ninguno": 13,
+        "p_valor": 0.001953125,
+        "diferencia": -0.16666666666666666,
+        "ic95_inf": -0.25,
+        "ic95_sup": -0.1,
+        "p_holm": 0.001953125,
+        "significativa": true,
+        "menor_tfn_que_arima": true,
+        "apoya_hipotesis": true
+      }
+    ],
+    "resumen_base_H10": [
+      {
+        "modelo": "arima",
+        "tasa_falsos_negativos": 0.3833333333333333,
+        "falsas_alarmas_por_mes": 1.9,
+        "sensibilidad": 0.6166666666666667
+      },
+      {
+        "modelo": "chronos2",
+        "tasa_falsos_negativos": 0.75,
+        "falsas_alarmas_por_mes": 0.3,
+        "sensibilidad": 0.25
+      },
+      {
+        "modelo": "deepar",
+        "tasa_falsos_negativos": 0.16666666666666669,
+        "falsas_alarmas_por_mes": 10.8,
+        "sensibilidad": 0.8333333333333333
+      },
+      {
+        "modelo": "reglas",
+        "tasa_falsos_negativos": 0.11666666666666667,
+        "falsas_alarmas_por_mes": 3.15,
+        "sensibilidad": 0.8833333333333332
+      },
+      {
+        "modelo": "tft",
+        "tasa_falsos_negativos": 0.21666666666666665,
+        "falsas_alarmas_por_mes": 1.95,
+        "sensibilidad": 0.7833333333333334
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+arima 1: CRPS=0.3835  ajuste=20s  {'p_max': 3, 'd_max': 1, 'q_max': 2}
+==> arima: elegida {'p_max': 3, 'd_max': 1, 'q_max': 2} (CRPS 0.3835)
+reglas 1: CRPS=0.4797  ajuste=0s  {'W': 30}
+reglas 2: CRPS=0.4701  ajuste=0s  {'W': 60}
+reglas 3: CRPS=0.4642  ajuste=0s  {'W': 120}
+==> reglas: elegida {'W': 120} (CRPS 0.4642)
+Seed set to 1001
+deepar 1: CRPS=0.4923  ajuste=14s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 40, 'num_layers': 1, 'dropout': 0.1, 'lr': 0.001}
+Seed set to 1001
+deepar 2: CRPS=0.4194  ajuste=12s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 30, 'hidden_size': 20, 'num_layers': 3, 'dropout': 0.0, 'lr': 0.0003}
+Seed set to 1001
+deepar 3: CRPS=0.6759  ajuste=14s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 80, 'num_layers': 3, 'dropout': 0.0, 'lr': 0.003}
+Seed set to 1001
+deepar 4: CRPS=0.4152  ajuste=23s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 40, 'num_layers': 1, 'dropout': 0.0, 'lr': 0.0003}
+Seed set to 1001
+deepar 5: CRPS=0.4156  ajuste=28s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 40, 'num_layers': 1, 'dropout': 0.1, 'lr': 0.0003}
+Seed set to 1001
+deepar 6: CRPS=0.4434  ajuste=30s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 40, 'num_layers': 3, 'dropout': 0.2, 'lr': 0.0003}
+Seed set to 1001
+deepar 7: CRPS=0.4329  ajuste=26s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 20, 'num_layers': 1, 'dropout': 0.1, 'lr': 0.001}
+Seed set to 1001
+deepar 8: CRPS=0.4794  ajuste=20s  {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 30, 'hidden_size': 40, 'num_layers': 2, 'dropout': 0.1, 'lr': 0.001}
+==> deepar: elegida {'trayectorias': 1000, 'batch_size': 64, 'lotes_por_epoca': 50, 'epocas': 40, 'contexto': 60, 'hidden_size': 40, 'num_layers': 1, 'dropout': 0.0, 'lr': 0.0003} (CRPS 0.4152)

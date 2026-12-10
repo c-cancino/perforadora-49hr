@@ -1,0 +1,23 @@
+{
+  "etapa": "e5_busqueda_reglas",
+  "fecha": "20261210-202429",
+  "commit": "216fa4c570278fc0eee3194628f8edc264b9ee10+cambios_sin_commit",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "conjunto": 1,
+    "semilla_entrenamiento": 1001
+  },
+  "resultados": {
+    "elegida": {
+      "W": 120
+    },
+    "crps": 0.46416581123073336,
+    "n": 3
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "etapa": "e5_busqueda_tft",
+  "fecha": "20261210-203647",
+  "commit": "216fa4c570278fc0eee3194628f8edc264b9ee10+cambios_sin_commit",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "conjunto": 1,
+    "semilla_entrenamiento": 1001
+  },
+  "resultados": {
+    "elegida": {
+      "batch_size": 64,
+      "lotes_por_epoca": 50,
+      "epocas": 40,
+      "contexto": 30,
+      "hidden_size": 32,
+      "heads": 1,
+      "hidden_continuous_size": 16,
+      "dropout": 0.1,
+      "lr": 0.001
+    },
+    "crps": 0.3834213531430106,
+    "n": 8
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "elegida": {
+    "config": {
+      "W": 120
+    },
+    "crps_validacion": 0.46416581123073336,
+    "seg_ajuste": 0.0,
+    "seg_total": 0.0,
+    "detalle": {
+      "W": 120
+    }
+  },
+  "todas": [
+    {
+      "config": {
+        "W": 30
+      },
+      "crps_validacion": 0.4797490373556208,
+      "seg_ajuste": 0.0,
+      "seg_total": 0.0,
+      "detalle": {
+        "W": 30
+      }
+    },
+    {
+      "config": {
+        "W": 60
+      },
+      "crps_validacion": 0.4700630130320291,
+      "seg_ajuste": 0.0,
+      "seg_total": 0.0,
+      "detalle": {
+        "W": 60
+      }
+    },
+    {
+      "config": {
+        "W": 120
+      },
+      "crps_validacion": 0.46416581123073336,
+      "seg_ajuste": 0.0,
+      "seg_total": 0.0,
+      "detalle": {
+        "W": 120
+      }
+    }
+  ]
+}

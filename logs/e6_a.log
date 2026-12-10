@@ -1,0 +1,40 @@
+arima r=1: ajuste 20s, pronóstico 0s
+arima r=2: ajuste 20s, pronóstico 0s
+arima r=3: ajuste 19s, pronóstico 0s
+arima r=4: ajuste 20s, pronóstico 0s
+arima r=5: ajuste 22s, pronóstico 0s
+arima r=6: ajuste 22s, pronóstico 0s
+arima r=7: ajuste 22s, pronóstico 0s
+arima r=8: ajuste 23s, pronóstico 0s
+arima r=9: ajuste 22s, pronóstico 0s
+arima r=10: ajuste 24s, pronóstico 0s
+reglas r=1: ajuste 0s, pronóstico 0s
+reglas r=2: ajuste 0s, pronóstico 0s
+reglas r=3: ajuste 0s, pronóstico 0s
+reglas r=4: ajuste 0s, pronóstico 0s
+reglas r=5: ajuste 0s, pronóstico 0s
+reglas r=6: ajuste 0s, pronóstico 0s
+reglas r=7: ajuste 0s, pronóstico 0s
+reglas r=8: ajuste 0s, pronóstico 0s
+reglas r=9: ajuste 0s, pronóstico 0s
+reglas r=10: ajuste 0s, pronóstico 0s
+Seed set to 1001
+deepar r=1: ajuste 28s, pronóstico 3s
+Seed set to 1002
+deepar r=2: ajuste 27s, pronóstico 2s
+Seed set to 1003
+deepar r=3: ajuste 27s, pronóstico 3s
+Seed set to 1004
+deepar r=4: ajuste 27s, pronóstico 3s
+Seed set to 1005
+deepar r=5: ajuste 27s, pronóstico 3s
+Seed set to 1006
+deepar r=6: ajuste 28s, pronóstico 3s
+Seed set to 1007
+deepar r=7: ajuste 28s, pronóstico 3s
+Seed set to 1008
+deepar r=8: ajuste 29s, pronóstico 3s
+Seed set to 1009
+deepar r=9: ajuste 24s, pronóstico 2s
+Seed set to 1010
+deepar r=10: ajuste 19s, pronóstico 2s

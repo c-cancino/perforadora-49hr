@@ -1,0 +1,61 @@
+{
+  "etapa": "e6_arima_r04",
+  "fecha": "20261210-202859",
+  "commit": "216fa4c570278fc0eee3194628f8edc264b9ee10+cambios_sin_commit",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "p_max": 3,
+    "d_max": 1,
+    "q_max": 2
+  },
+  "resultados": {
+    "conjunto": 4,
+    "semilla": 1004,
+    "seg_ajuste": 19.7,
+    "seg_pronostico": {
+      "base": 0.0,
+      "deriva_mitad": 0.0,
+      "ruido_doble": 0.0
+    },
+    "detalle": {
+      "ordenes": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

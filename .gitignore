@@ -10,3 +10,9 @@ setup.log
 resultados/modelos/
 *.ckpt
 .DS_Store
+
+# Informes del curso: no se versionan
+*.tex
+*.pdf
+*.bib
+informe*/
