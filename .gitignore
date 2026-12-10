@@ -1,0 +1,12 @@
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+lightning_logs/
+setup.log
+resultados/modelos/
+*.ckpt
+.DS_Store

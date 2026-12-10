@@ -1,0 +1,57 @@
+# Configuración del simulador del arranque de la perforadora 49HR (etapa E2).
+# Cada valor está documentado en docs/ficha_parametros.md con su fuente o
+# con la indicación de que es un supuesto del grupo.
+
+version: "1.0"
+
+experimento:
+  R: 10                     # número de conjuntos de datos (sección 4.1.2)
+  semilla_base: 2026        # semilla del conjunto r = semilla_base + r
+  semilla_tipos: 49         # semilla para repartir los tipos de falla de prueba
+
+operacion:
+  dias: 365
+  arranques_por_dia: [4, 8]          # entero al azar, ambos inclusive
+  horas_por_arranque: [1.5, 3.5]     # horas de operación tras cada arranque (uniforme)
+  horas_entre_laboratorios: 125      # análisis de aceite cada 125 h (Chambi et al.)
+
+particion:                  # meses (1 a 12) de cada tramo
+  entrenamiento: [1, 8]
+  validacion: [9, 10]
+  prueba: [11, 12]
+
+fallas:
+  por_tramo: {entrenamiento: 0, validacion: 2, prueba: 6}
+  tipos: [F1, F2, F3, F4]
+  deriva_arranques: [5, 30]          # D, entero al azar, ambos inclusive
+  forma_deriva: 2.0                  # desviación = magnitud * (k / D) ** forma
+  separacion_minima: 50              # arranques entre dos fallas consecutivas
+  margen_inicio_tramo: 35            # la deriva y la ventana H = 20 quedan dentro del tramo
+  retardo_hierro: 5                  # arranques de retardo del hierro en F3
+
+# Variables del sistema. Las AR(1) se expresan como (phi, desviación de la innovación).
+variables:
+  voltaje_barras:    {unidad: V,    nominal: 4160.0, ar: [0.7, 25.0]}
+  temp_sala:         {unidad: "°C", nominal: 24.0,   amplitud_estacional: 6.0, ar: [0.8, 1.0]}
+  corriente_arranque: {unidad: A,   nominal: 2400.0, ar: [0.5, 40.0]}
+  temp_devanados:    {unidad: "°C", base: 45.0, coef_sala: 0.9, ar: [0.6, 1.5]}
+  temp_aceite:       {unidad: "°C", base: 48.0, coef_sala: 0.4, ar: [0.7, 1.0]}
+  presion_aceite:    {unidad: kPa,  nominal: 310.0, coef_temp_aceite: -0.5, ar: [0.6, 6.0]}
+  vel_rms_motor:     {unidad: mm/s, nominal: 1.8,  ar_log: [0.5, 0.08]}
+  acel_rms_caja:     {unidad: g,    nominal: 0.45, ar_log: [0.5, 0.10]}
+  hierro_aceite:     {unidad: ppm,  nominal: 18.0, sd: 2.0}
+  viscosidad_40:     {unidad: cSt,  nominal: 220.0, sd_relativa: 0.015}
+
+# Magnitud final de cada firma (al llegar a la falla). Las de variables AR se
+# expresan en desviaciones estándar marginales de la variable sana.
+firmas:
+  F1: {corriente_arranque: 4.0, temp_devanados: 4.0}
+  F2: {vel_rms_motor: 5.0}
+  F3: {acel_rms_caja: 5.0, hierro_aceite_ppm: 15.0}
+  F4: {temp_aceite: 4.0, presion_aceite: -4.0, viscosidad_relativa: -0.08}
+
+# Escenarios del análisis de sensibilidad (sección 4.3.2): un supuesto a la vez.
+escenarios:
+  base:           {magnitud: 1.0, ruido: 1.0}
+  deriva_mitad:   {magnitud: 0.5, ruido: 1.0}
+  ruido_doble:    {magnitud: 1.0, ruido: 2.0}
