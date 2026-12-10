@@ -1,0 +1,19 @@
+# Python 3.11.18. Versiones fijadas en la etapa E1 (ver docs/entorno.md).
+# PyTorch con CUDA: pip install torch==2.15.0 (rueda cu132 en Linux con GPU NVIDIA)
+torch==2.15.0
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+properscoring==0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.4
+pytest==9.2.0
+gluonts==0.17.0
+lightning==2.6.6
+pytorch-forecasting==1.8.0
+chronos-forecasting==3.0.0
+transformers==5.27.0
+accelerate==1.16.0

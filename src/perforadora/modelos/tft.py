@@ -29,6 +29,21 @@ def formato_largo(prep: Preparado, t_fin: int) -> pd.DataFrame:
     return pd.concat(partes, ignore_index=True)
 
 
+def construir_dataset(prep: Preparado, contexto: int):
+    """TimeSeriesDataSet del tramo de entrenamiento, sin reescalar (los datos ya vienen normalizados)."""
+    from pytorch_forecasting import TimeSeriesDataSet
+    from pytorch_forecasting.data.encoders import TorchNormalizer
+    return TimeSeriesDataSet(
+        formato_largo(prep, prep.i_val), time_idx="time_idx", target="valor", group_ids=["serie"],
+        max_encoder_length=contexto, min_encoder_length=contexto,
+        max_prediction_length=1, static_categoricals=["serie"],
+        time_varying_unknown_reals=["valor"] + [f"x_{v}" for v in VARIABLES],
+        target_normalizer=TorchNormalizer(method="identity", center=False),
+        scalers={f"x_{v}": None for v in VARIABLES},
+        add_relative_time_idx=False, add_target_scales=False, add_encoder_length=False,
+    )
+
+
 class TFT:
     nombre = "tft"
 
@@ -38,22 +53,12 @@ class TFT:
 
     def ajustar(self, prep: Preparado):
         import lightning.pytorch as pl
-        from pytorch_forecasting import TemporalFusionTransformer, TimeSeriesDataSet
-        from pytorch_forecasting.data.encoders import TorchNormalizer
+        from pytorch_forecasting import TemporalFusionTransformer
         from pytorch_forecasting.metrics import QuantileLoss
         logging.getLogger("lightning.pytorch").setLevel(logging.ERROR)
         pl.seed_everything(self.semilla, workers=True)
         c = self.cfg
-        df = formato_largo(prep, prep.i_val)
-        self.dataset = TimeSeriesDataSet(
-            df, time_idx="time_idx", target="valor", group_ids=["serie"],
-            max_encoder_length=int(c["contexto"]), min_encoder_length=int(c["contexto"]),
-            max_prediction_length=1, static_categoricals=["serie"],
-            time_varying_unknown_reals=["valor"] + [f"x_{v}" for v in VARIABLES],
-            target_normalizer=TorchNormalizer(method="identity", center=False),
-            scalers={f"x_{v}": None for v in VARIABLES},
-            add_relative_time_idx=False, add_target_scales=False, add_encoder_length=False,
-        )
+        self.dataset = construir_dataset(prep, int(c["contexto"]))
         cargador = self.dataset.to_dataloader(train=True, batch_size=int(c["batch_size"]), num_workers=0)
         self.modelo = TemporalFusionTransformer.from_dataset(
             self.dataset, learning_rate=float(c["lr"]), hidden_size=int(c["hidden_size"]),
@@ -85,7 +90,9 @@ class TFT:
         k = idx["serie"].map({s: i for i, s in enumerate(MONITOREADAS)}).to_numpy()
         salida[idx["time_idx"].to_numpy() - t_ini, k] = q
         assert not np.isnan(salida).any(), "TFT no pronosticó todos los arranques"
-        return salida
+        # La pérdida por cuantiles no impide que los cuantiles se crucen; se reordenan
+        # (reordenamiento monótono de Chernozhukov et al., 2010), lo que no empeora el CRPS.
+        return np.sort(salida, axis=2)
 
     def descripcion(self) -> dict:
         return dict(self.cfg)

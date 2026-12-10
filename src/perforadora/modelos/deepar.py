@@ -9,6 +9,7 @@ las trayectorias muestreadas.
 from __future__ import annotations
 
 import logging
+import tempfile
 
 import numpy as np
 import pandas as pd
@@ -71,7 +72,9 @@ class DeepAR:
             num_batches_per_epoch=int(c["lotes_por_epoca"]),
             trainer_kwargs={"max_epochs": int(c["epocas"]), "accelerator": "auto",
                             "enable_progress_bar": False, "logger": False,
-                            "enable_checkpointing": False, "deterministic": "warn"},
+                            "enable_model_summary": False,
+                            "default_root_dir": tempfile.mkdtemp(prefix="deepar_"),
+                            "deterministic": "warn"},
         )
         self.predictor = est.train(ent)
         return self
