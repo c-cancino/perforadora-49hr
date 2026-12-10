@@ -1,0 +1,6 @@
+# Chronos-2 (amazon/chronos-2) con ajuste fino completo. Espacio fijado antes de la etapa E5.
+fijos: {batch_size: 64, modo: full}
+espacio:
+  contexto: [30, 60, 120]
+  lr: [0.000001, 0.00001, 0.00003]
+  pasos: [200, 500, 1000]

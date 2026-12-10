@@ -1,0 +1,3 @@
+# ARIMA univariado: un modelo por variable monitoreada; órdenes por AIC en entrenamiento.
+fijos: {p_max: 3, d_max: 1, q_max: 2}
+espacio: {}
