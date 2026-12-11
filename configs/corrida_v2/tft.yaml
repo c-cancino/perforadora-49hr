@@ -1,0 +1,11 @@
+# TFT, corrida 2: espacio ampliado (más capacidad y entrenamientos más largos).
+fijos: {lotes_por_epoca: 100}
+espacio:
+  contexto: [30, 60, 120]
+  hidden_size: [16, 32, 64, 128]
+  heads: [1, 2, 4]
+  hidden_continuous_size: [8, 16, 32]
+  dropout: [0.0, 0.1, 0.2, 0.3]
+  lr: [0.0001, 0.0003, 0.001, 0.003]
+  epocas: [50, 100, 200]
+  batch_size: [32, 64, 128]

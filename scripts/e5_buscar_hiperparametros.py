@@ -13,14 +13,14 @@ import time
 import numpy as np
 import yaml
 
-from comun import DATOS, RAIZ, RES
+from comun import CFG_EXP, CFG_MOD, DATOS, RAIZ, RES
 from perforadora.datos import preparar
 from perforadora.evaluacion import crps_cuantiles
 from perforadora.modelos import MODELOS, pronosticar
 from perforadora.registro import registrar
 from perforadora.simulador import cargar_conjunto
 
-exp = yaml.safe_load(open(RAIZ / "configs" / "experimento.yaml"))
+exp = yaml.safe_load(open(CFG_EXP))
 r = exp["conjunto_busqueda"]
 datos, _ = cargar_conjunto(DATOS / "base", r)
 prep = preparar(datos)
@@ -32,7 +32,7 @@ SALIDA.mkdir(parents=True, exist_ok=True)
 
 
 def configuraciones(nombre):
-    c = yaml.safe_load(open(RAIZ / "configs" / "modelos" / f"{nombre}.yaml"))
+    c = yaml.safe_load(open(CFG_MOD / f"{nombre}.yaml"))
     esp = c.get("espacio") or {}
     if not esp:
         return [dict(c["fijos"])]

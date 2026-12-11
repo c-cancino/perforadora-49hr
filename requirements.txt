@@ -17,3 +17,4 @@ pytorch-forecasting==1.8.0
 chronos-forecasting==3.0.0
 transformers==5.27.0
 accelerate==1.16.0
+peft==0.22.0

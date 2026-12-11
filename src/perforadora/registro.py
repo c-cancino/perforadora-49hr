@@ -3,6 +3,7 @@ en un archivo propio; nunca se sobrescribe una corrida anterior (sección 4.3.1)
 from __future__ import annotations
 
 import json
+import os
 import platform
 import subprocess
 import sys
@@ -37,6 +38,9 @@ def registrar(etapa: str, configuracion: dict, resultados: dict) -> Path:
     carpeta = RAIZ / "resultados" / "corridas"
     carpeta.mkdir(parents=True, exist_ok=True)
     marca = datetime.now().strftime("%Y%m%d-%H%M%S")
+    corrida = os.environ.get("CORRIDA")
+    if corrida:
+        etapa = f"{corrida}_{etapa}"
     ruta = carpeta / f"{marca}_{etapa}.json"
     n = 1
     while ruta.exists():

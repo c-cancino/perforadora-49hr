@@ -1,0 +1,5 @@
+# Reglas determinísticas: media ± 2,33 desviaciones estándar de los últimos W arranques.
+# W se elige en validación con el mismo criterio (CRPS) y los mismos candidatos que el contexto.
+fijos: {}
+espacio: {W: [30, 60, 120]}
+busqueda: grilla

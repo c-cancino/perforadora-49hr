@@ -12,13 +12,13 @@ import time
 import numpy as np
 import yaml
 
-from comun import DATOS, RAIZ, RES
+from comun import CFG_EXP, CFG_MOD, DATOS, RAIZ, RES
 from perforadora.datos import preparar
 from perforadora.modelos import MODELOS, pronosticar
 from perforadora.registro import registrar
 from perforadora.simulador import cargar_config, cargar_conjunto
 
-exp = yaml.safe_load(open(RAIZ / "configs" / "experimento.yaml"))
+exp = yaml.safe_load(open(CFG_EXP))
 sim = cargar_config(RAIZ / "configs" / "simulador.yaml")
 R = sim["experimento"]["R"]
 ESCENARIOS = list(sim["escenarios"])

@@ -1,0 +1,14 @@
+# Corrida 2 (presupuesto de ajuste ampliado). Motivo: en la corrida 1 el presupuesto
+# fue modesto (8 configuraciones, entrenamientos de 15–100 s). Se triplica el número
+# de configuraciones y se amplían los espacios de búsqueda, con el MISMO presupuesto
+# para DeepAR, TFT y Chronos-2. Todo lo demás es idéntico a la corrida 1: simulador
+# congelado, datos, partición, regla de alerta, criterio de selección (CRPS en
+# validación del conjunto 1) y semillas. La corrida 1 se conserva en resultados/.
+configuraciones_por_modelo: 24
+semilla_busqueda: 7
+conjunto_busqueda: 1
+semilla_entrenamiento_base: 1000
+horizontes: [5, 10, 20]
+horizonte_principal: 10
+alfa: 0.05
+bootstrap: 10000
