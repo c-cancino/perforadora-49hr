@@ -1,0 +1,14 @@
+# Corrida final (análisis principal del informe final).
+# Regla fijada ANTES de evaluar en el tramo de prueba la corrida 2: el commit que
+# agrega este archivo es anterior a cualquier resultado de prueba de corrida_v2.
+#
+# Para cada modelo se usa la configuración con MENOR CRPS EN VALIDACIÓN (conjunto 1,
+# arranques sanos) entre todas las evaluadas en la corrida 1 (8) y la corrida 2 (24),
+# es decir, una búsqueda de 32 configuraciones por modelo, con el mismo presupuesto
+# para DeepAR, TFT y Chronos-2. Es el mismo criterio de elección de la sección 4.1.2;
+# solo cambia el número de configuraciones. ARIMA y las reglas no cambian.
+# Los resultados de prueba NO intervienen en la elección.
+# Las corridas 1 y 2 se conservan y se informan como análisis complementarios.
+criterio: crps_validacion_minimo
+fuentes: [resultados/e5_busqueda, resultados/corrida_v2/e5_busqueda]
+modelos: [arima, reglas, deepar, tft, chronos2]

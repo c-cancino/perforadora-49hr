@@ -3,7 +3,8 @@
 La variable de entorno CORRIDA elige el conjunto de configuraciones y la carpeta
 de resultados: sin definir = corrida 1 (configs/modelos, resultados/);
 CORRIDA=v2 = corrida 2 con presupuesto de ajuste ampliado
-(configs/corrida_v2/, resultados/corrida_v2/). Ninguna corrida sobrescribe a otra.
+(configs/corrida_v2/, resultados/corrida_v2/); CORRIDA=final = corrida final según
+configs/corrida_final/regla.yaml. Ninguna corrida sobrescribe a otra.
 """
 import os
 import sys

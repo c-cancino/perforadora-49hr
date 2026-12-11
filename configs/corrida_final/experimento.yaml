@@ -1,0 +1,9 @@
+# Condiciones comunes del experimento (secciones 4.1.2 y 4.3).
+configuraciones_por_modelo: 8      # presupuesto de ajuste: igual para DeepAR, TFT y Chronos-2
+semilla_busqueda: 7                # sorteo de configuraciones
+conjunto_busqueda: 1               # la búsqueda se hace solo en el primer conjunto
+semilla_entrenamiento_base: 1000   # semilla de entrenamiento del conjunto r = base + r
+horizontes: [5, 10, 20]
+horizonte_principal: 10
+alfa: 0.05
+bootstrap: 10000
