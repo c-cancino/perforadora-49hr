@@ -1,0 +1,5 @@
+Seed set to 1001
+tft 1: CRPS=0.4632  ajuste=423s  {'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 128, 'heads': 1, 'hidden_continuous_size': 16, 'dropout': 0.0, 'lr': 0.0001, 'epocas': 100, 'batch_size': 128}
+Seed set to 1001
+tft 2: CRPS=0.6040  ajuste=361s  {'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 128, 'heads': 1, 'hidden_continuous_size': 8, 'dropout': 0.2, 'lr': 0.003, 'epocas': 100, 'batch_size': 128}
+Seed set to 1001

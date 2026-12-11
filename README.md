@@ -20,7 +20,9 @@ detección, falsas alarmas y anticipación?
 **Hipótesis:** cada uno de los tres modelos detecta las fallas con una tasa de
 falsos negativos menor que la de ARIMA, con una ventana de H = 10 arranques.
 
-Los resultados están en [`resultados/RESULTADOS.md`](resultados/RESULTADOS.md).
+Los resultados principales (corrida final) están en
+[`resultados/corrida_final/RESULTADOS.md`](resultados/corrida_final/RESULTADOS.md);
+los de la corrida 1, en [`resultados/RESULTADOS.md`](resultados/RESULTADOS.md).
 
 ## Diseño (resumen del capítulo 4 del informe)
 

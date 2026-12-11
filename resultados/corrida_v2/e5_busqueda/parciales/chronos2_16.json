@@ -1,0 +1,1 @@
+{"i": 16, "config": {"contexto": 256, "lr": 1e-06, "pasos": 500, "batch_size": 32, "modo": "lora"}, "crps_validacion": 0.40267632965195405, "seg_ajuste": 42.4, "seg_total": 43.0, "detalle": {"contexto": 256, "lr": 1e-06, "pasos": 500, "batch_size": 32, "modo": "lora"}}

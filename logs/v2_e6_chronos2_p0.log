@@ -1,0 +1,47 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  96%|█████████▋| 164/170 [00:00<00:00, 1615.80it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1632.28it/s]
+{'loss': '0.2945', 'grad_norm': '0.2035', 'learning_rate': '2.852e-05', 'epoch': '0.05'}
+{'loss': '0.2759', 'grad_norm': '0.235', 'learning_rate': '2.702e-05', 'epoch': '0.1'}
+{'loss': '0.2783', 'grad_norm': '0.1705', 'learning_rate': '2.552e-05', 'epoch': '0.15'}
+{'loss': '0.2729', 'grad_norm': '0.1928', 'learning_rate': '2.401e-05', 'epoch': '0.2'}
+{'loss': '0.2729', 'grad_norm': '0.2139', 'learning_rate': '2.252e-05', 'epoch': '0.25'}
+{'loss': '0.2669', 'grad_norm': '0.2245', 'learning_rate': '2.102e-05', 'epoch': '0.3'}
+{'loss': '0.2765', 'grad_norm': '0.1905', 'learning_rate': '1.951e-05', 'epoch': '0.35'}
+{'loss': '0.2712', 'grad_norm': '0.1751', 'learning_rate': '1.802e-05', 'epoch': '0.4'}
+{'loss': '0.2677', 'grad_norm': '0.2737', 'learning_rate': '1.652e-05', 'epoch': '0.45'}
+{'loss': '0.2693', 'grad_norm': '0.1833', 'learning_rate': '1.501e-05', 'epoch': '0.5'}
+{'loss': '0.2761', 'grad_norm': '0.2679', 'learning_rate': '1.352e-05', 'epoch': '0.55'}
+{'loss': '0.2658', 'grad_norm': '0.2038', 'learning_rate': '1.202e-05', 'epoch': '0.6'}
+{'loss': '0.2717', 'grad_norm': '0.2273', 'learning_rate': '1.052e-05', 'epoch': '0.65'}
+{'loss': '0.2756', 'grad_norm': '0.1761', 'learning_rate': '9.015e-06', 'epoch': '0.7'}
+{'loss': '0.2631', 'grad_norm': '0.21', 'learning_rate': '7.515e-06', 'epoch': '0.75'}
+{'loss': '0.2699', 'grad_norm': '0.216', 'learning_rate': '6.015e-06', 'epoch': '0.8'}
+{'loss': '0.2622', 'grad_norm': '0.2389', 'learning_rate': '4.515e-06', 'epoch': '0.85'}
+{'loss': '0.2733', 'grad_norm': '0.2399', 'learning_rate': '3.015e-06', 'epoch': '0.9'}
+{'loss': '0.2683', 'grad_norm': '0.1694', 'learning_rate': '1.515e-06', 'epoch': '0.95'}
+{'loss': '0.2717', 'grad_norm': '0.1689', 'learning_rate': '1.5e-08', 'epoch': '1'}
+{'train_runtime': '385.7', 'train_samples_per_second': '331.9', 'train_steps_per_second': '5.185', 'train_loss': '0.2722', 'epoch': '1'}
+chronos2 r=1: ajuste 391s, pronóstico 18s
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  29%|██▉       | 50/170 [00:00<00:00, 479.97it/s]Loading weights:  58%|█████▊    | 98/170 [00:00<00:00, 472.51it/s]Loading weights:  92%|█████████▏| 157/170 [00:00<00:00, 518.08it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 462.31it/s]
+{'loss': '0.2765', 'grad_norm': '0.1791', 'learning_rate': '2.852e-05', 'epoch': '0.05'}
+{'loss': '0.2789', 'grad_norm': '0.1621', 'learning_rate': '2.702e-05', 'epoch': '0.1'}
+{'loss': '0.2755', 'grad_norm': '0.1924', 'learning_rate': '2.552e-05', 'epoch': '0.15'}
+{'loss': '0.2818', 'grad_norm': '0.2121', 'learning_rate': '2.401e-05', 'epoch': '0.2'}
+{'loss': '0.2669', 'grad_norm': '0.1237', 'learning_rate': '2.252e-05', 'epoch': '0.25'}
+{'loss': '0.2709', 'grad_norm': '0.2101', 'learning_rate': '2.102e-05', 'epoch': '0.3'}
+{'loss': '0.2689', 'grad_norm': '0.158', 'learning_rate': '1.951e-05', 'epoch': '0.35'}
+{'loss': '0.2705', 'grad_norm': '0.1396', 'learning_rate': '1.802e-05', 'epoch': '0.4'}
+{'loss': '0.2754', 'grad_norm': '0.2251', 'learning_rate': '1.652e-05', 'epoch': '0.45'}
+{'loss': '0.2683', 'grad_norm': '0.2031', 'learning_rate': '1.501e-05', 'epoch': '0.5'}
+{'loss': '0.267', 'grad_norm': '0.1331', 'learning_rate': '1.352e-05', 'epoch': '0.55'}
+{'loss': '0.2773', 'grad_norm': '0.169', 'learning_rate': '1.202e-05', 'epoch': '0.6'}
+{'loss': '0.2888', 'grad_norm': '0.1656', 'learning_rate': '1.052e-05', 'epoch': '0.65'}
+{'loss': '0.2649', 'grad_norm': '0.2545', 'learning_rate': '9.015e-06', 'epoch': '0.7'}
+{'loss': '0.2771', 'grad_norm': '0.1702', 'learning_rate': '7.515e-06', 'epoch': '0.75'}
+{'loss': '0.2843', 'grad_norm': '0.1954', 'learning_rate': '6.015e-06', 'epoch': '0.8'}
+{'loss': '0.2697', 'grad_norm': '0.1935', 'learning_rate': '4.515e-06', 'epoch': '0.85'}
+{'loss': '0.2753', 'grad_norm': '0.1737', 'learning_rate': '3.015e-06', 'epoch': '0.9'}
+{'loss': '0.2693', 'grad_norm': '0.1453', 'learning_rate': '1.515e-06', 'epoch': '0.95'}
+{'loss': '0.2649', 'grad_norm': '0.342', 'learning_rate': '1.5e-08', 'epoch': '1'}
+{'train_runtime': '408.1', 'train_samples_per_second': '313.6', 'train_steps_per_second': '4.901', 'train_loss': '0.2736', 'epoch': '1'}
+chronos2 r=6: ajuste 413s, pronóstico 17s

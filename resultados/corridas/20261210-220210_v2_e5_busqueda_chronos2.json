@@ -1,0 +1,27 @@
+{
+  "etapa": "v2_e5_busqueda_chronos2",
+  "fecha": "20261210-220210",
+  "commit": "7bccea3b363ba1d8d4b56d6de7a3ce9ad3b9ec67",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "conjunto": 1,
+    "semilla_entrenamiento": 1001
+  },
+  "resultados": {
+    "elegida": {
+      "contexto": 512,
+      "lr": 3e-05,
+      "pasos": 2000,
+      "batch_size": 64,
+      "modo": "lora"
+    },
+    "crps": 0.38890953914137516,
+    "n": 24
+  }
+}

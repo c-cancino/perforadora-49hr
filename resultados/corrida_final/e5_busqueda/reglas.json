@@ -1,0 +1,10 @@
+{
+  "elegida": {
+    "config": {
+      "W": 120
+    },
+    "crps_validacion": 0.46416581123073336,
+    "corrida": "corrida_1"
+  },
+  "todas": []
+}

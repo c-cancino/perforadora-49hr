@@ -1,0 +1,29 @@
+       escenario  ... anticipacion_media_arranques
+5           base  ...                        3.697
+6           base  ...                        5.317
+7           base  ...                        4.908
+8           base  ...                        4.857
+9           base  ...                        4.450
+20  deriva_mitad  ...                        3.056
+21  deriva_mitad  ...                        5.062
+22  deriva_mitad  ...                        4.803
+23  deriva_mitad  ...                        5.307
+24  deriva_mitad  ...                        4.109
+35   ruido_doble  ...                        7.803
+36   ruido_doble  ...                        4.271
+37   ruido_doble  ...                        8.567
+38   ruido_doble  ...                        5.047
+39   ruido_doble  ...                        8.950
+
+[15 rows x 8 columns]
+     modelo  fallas_pareadas  tfn_modelo  tfn_arima  solo_modelo  solo_arima  ambos  ninguno  p_valor  diferencia  ic95_inf  ic95_sup  p_holm  significativa  menor_tfn_que_arima  apoya_hipotesis
+0  chronos2               60      0.7000     0.3833            0          19     18       23      0.0      0.3167       0.2    0.4500     0.0           True                False            False
+1    deepar               60      0.1167     0.3833           16           0     37        7      0.0     -0.2667      -0.4   -0.1500     0.0           True                 True             True
+2       tft               60      0.1000     0.3833           17           0     37        6      0.0     -0.2833      -0.4   -0.1833     0.0           True                 True             True
+          crps_relativo_arima  cobertura_98
+modelo                                     
+arima                   1.000         0.975
+chronos2                1.026         0.982
+deepar                  1.108         0.949
+reglas                  1.253         0.984
+tft                     1.000         0.973

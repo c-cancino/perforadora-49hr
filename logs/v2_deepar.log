@@ -1,0 +1,11 @@
+Seed set to 1001
+deepar 1: CRPS=0.6271  ajuste=124s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 20, 'num_layers': 2, 'dropout': 0.0, 'lr': 0.003, 'epocas': 50, 'batch_size': 64}
+Seed set to 1001
+deepar 2: CRPS=0.6440  ajuste=163s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 128, 'num_layers': 3, 'dropout': 0.0, 'lr': 0.003, 'epocas': 50, 'batch_size': 128}
+Seed set to 1001
+deepar 3: CRPS=0.5270  ajuste=100s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 20, 'num_layers': 1, 'dropout': 0.2, 'lr': 0.003, 'epocas': 100, 'batch_size': 32}
+Seed set to 1001
+deepar 4: CRPS=0.8140  ajuste=405s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 80, 'num_layers': 2, 'dropout': 0.0, 'lr': 0.0003, 'epocas': 200, 'batch_size': 128}
+Seed set to 1001
+deepar 5: CRPS=0.4762  ajuste=84s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 40, 'num_layers': 2, 'dropout': 0.1, 'lr': 0.0001, 'epocas': 100, 'batch_size': 64}
+Seed set to 1001

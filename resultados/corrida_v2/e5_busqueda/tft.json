@@ -1,0 +1,704 @@
+{
+  "elegida": {
+    "i": 22,
+    "config": {
+      "lotes_por_epoca": 100,
+      "contexto": 120,
+      "hidden_size": 64,
+      "heads": 1,
+      "hidden_continuous_size": 32,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "epocas": 50,
+      "batch_size": 128
+    },
+    "crps_validacion": 0.381921549939105,
+    "seg_ajuste": 222.9,
+    "seg_total": 223.5,
+    "detalle": {
+      "lotes_por_epoca": 100,
+      "contexto": 120,
+      "hidden_size": 64,
+      "heads": 1,
+      "hidden_continuous_size": 32,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "epocas": 50,
+      "batch_size": 128
+    }
+  },
+  "todas": [
+    {
+      "i": 0,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.0001,
+        "epocas": 100,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.4621709632194405,
+      "seg_ajuste": 719.0,
+      "seg_total": 720.8,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.0001,
+        "epocas": 100,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 1,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.2,
+        "lr": 0.003,
+        "epocas": 100,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.6056875632327837,
+      "seg_ajuste": 743.7,
+      "seg_total": 745.2,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.2,
+        "lr": 0.003,
+        "epocas": 100,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 2,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 32,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.4272959183571667,
+      "seg_ajuste": 2138.9,
+      "seg_total": 2143.5,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 32,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 3,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 50,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.4365822585984525,
+      "seg_ajuste": 563.6,
+      "seg_total": 565.5,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 50,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 4,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.003,
+        "epocas": 100,
+        "batch_size": 32
+      },
+      "crps_validacion": 0.4692465128872426,
+      "seg_ajuste": 747.8,
+      "seg_total": 749.3,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.003,
+        "epocas": 100,
+        "batch_size": 32
+      }
+    },
+    {
+      "i": 5,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 32
+      },
+      "crps_validacion": 0.4387560744041128,
+      "seg_ajuste": 2044.9,
+      "seg_total": 2045.7,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 32
+      }
+    },
+    {
+      "i": 6,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.1,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.5617994033447666,
+      "seg_ajuste": 566.0,
+      "seg_total": 567.0,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.1,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 7,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.6475523474543434,
+      "seg_ajuste": 2150.0,
+      "seg_total": 2150.7,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 8,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 32
+      },
+      "crps_validacion": 0.6199815967194512,
+      "seg_ajuste": 1626.6,
+      "seg_total": 1627.2,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 32
+      }
+    },
+    {
+      "i": 9,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 128,
+        "heads": 2,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 100,
+        "batch_size": 32
+      },
+      "crps_validacion": 0.4643105043113697,
+      "seg_ajuste": 388.6,
+      "seg_total": 389.1,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 128,
+        "heads": 2,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 100,
+        "batch_size": 32
+      }
+    },
+    {
+      "i": 10,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.38920545526895917,
+      "seg_ajuste": 176.6,
+      "seg_total": 177.3,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 32,
+        "heads": 4,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 11,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 4,
+        "hidden_continuous_size": 16,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 50,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.3868878111233887,
+      "seg_ajuste": 232.1,
+      "seg_total": 232.7,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 4,
+        "hidden_continuous_size": 16,
+        "dropout": 0.2,
+        "lr": 0.001,
+        "epocas": 50,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 12,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 64,
+        "heads": 4,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.3828625647855639,
+      "seg_ajuste": 242.0,
+      "seg_total": 243.3,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 64,
+        "heads": 4,
+        "hidden_continuous_size": 32,
+        "dropout": 0.2,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 13,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "epocas": 100,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.6006666038856806,
+      "seg_ajuste": 463.1,
+      "seg_total": 463.5,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "epocas": 100,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 14,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 32
+      },
+      "crps_validacion": 0.3842288740126153,
+      "seg_ajuste": 185.7,
+      "seg_total": 186.2,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "epocas": 50,
+        "batch_size": 32
+      }
+    },
+    {
+      "i": 15,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.7080770988108447,
+      "seg_ajuste": 650.5,
+      "seg_total": 650.9,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "epocas": 200,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 16,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 32,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.4620473007816526,
+      "seg_ajuste": 194.6,
+      "seg_total": 195.0,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 32,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 17,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "epocas": 100,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.38347687009532777,
+      "seg_ajuste": 258.2,
+      "seg_total": 258.5,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "epocas": 100,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 18,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 128,
+        "heads": 2,
+        "hidden_continuous_size": 16,
+        "dropout": 0.3,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.4763911325611334,
+      "seg_ajuste": 221.0,
+      "seg_total": 222.0,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 128,
+        "heads": 2,
+        "hidden_continuous_size": 16,
+        "dropout": 0.3,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 64
+      }
+    },
+    {
+      "i": 19,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.1,
+        "lr": 0.003,
+        "epocas": 200,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.5836666749270701,
+      "seg_ajuste": 406.6,
+      "seg_total": 406.8,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 32,
+        "heads": 2,
+        "hidden_continuous_size": 8,
+        "dropout": 0.1,
+        "lr": 0.003,
+        "epocas": 200,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 20,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.0001,
+        "epocas": 100,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.3859873860789014,
+      "seg_ajuste": 209.7,
+      "seg_total": 210.0,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 30,
+        "hidden_size": 16,
+        "heads": 1,
+        "hidden_continuous_size": 16,
+        "dropout": 0.0,
+        "lr": 0.0001,
+        "epocas": 100,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 21,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 16,
+        "heads": 2,
+        "hidden_continuous_size": 32,
+        "dropout": 0.0,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.40115656896256285,
+      "seg_ajuste": 97.0,
+      "seg_total": 97.3,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 16,
+        "heads": 2,
+        "hidden_continuous_size": 32,
+        "dropout": 0.0,
+        "lr": 0.003,
+        "epocas": 50,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 22,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.1,
+        "lr": 0.0001,
+        "epocas": 50,
+        "batch_size": 128
+      },
+      "crps_validacion": 0.381921549939105,
+      "seg_ajuste": 222.9,
+      "seg_total": 223.5,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 120,
+        "hidden_size": 64,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.1,
+        "lr": 0.0001,
+        "epocas": 50,
+        "batch_size": 128
+      }
+    },
+    {
+      "i": 23,
+      "config": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 64
+      },
+      "crps_validacion": 0.6309319669156945,
+      "seg_ajuste": 421.8,
+      "seg_total": 422.1,
+      "detalle": {
+        "lotes_por_epoca": 100,
+        "contexto": 60,
+        "hidden_size": 128,
+        "heads": 1,
+        "hidden_continuous_size": 32,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "epocas": 200,
+        "batch_size": 64
+      }
+    }
+  ]
+}

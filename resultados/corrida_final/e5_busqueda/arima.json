@@ -1,0 +1,12 @@
+{
+  "elegida": {
+    "config": {
+      "p_max": 3,
+      "d_max": 1,
+      "q_max": 2
+    },
+    "crps_validacion": 0.3835200015631423,
+    "corrida": "corrida_1"
+  },
+  "todas": []
+}

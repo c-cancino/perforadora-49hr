@@ -1,0 +1,17 @@
+Seed set to 1001
+deepar 3: CRPS=0.5270  ajuste=325s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 20, 'num_layers': 1, 'dropout': 0.2, 'lr': 0.003, 'epocas': 100, 'batch_size': 32}
+Seed set to 1001
+deepar 6: CRPS=0.7273  ajuste=655s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 40, 'num_layers': 2, 'dropout': 0.0, 'lr': 0.003, 'epocas': 200, 'batch_size': 128}
+Seed set to 1001
+deepar 9: CRPS=0.4733  ajuste=530s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 20, 'num_layers': 1, 'dropout': 0.1, 'lr': 0.0001, 'epocas': 200, 'batch_size': 64}
+Seed set to 1001
+deepar 12: CRPS=0.6248  ajuste=114s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 40, 'num_layers': 2, 'dropout': 0.1, 'lr': 0.001, 'epocas': 50, 'batch_size': 32}
+Seed set to 1001
+deepar 15: CRPS=0.7085  ajuste=930s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 80, 'num_layers': 1, 'dropout': 0.2, 'lr': 0.003, 'epocas': 200, 'batch_size': 64}
+Seed set to 1001
+deepar 18: CRPS=0.5046  ajuste=196s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 20, 'num_layers': 3, 'dropout': 0.2, 'lr': 0.001, 'epocas': 100, 'batch_size': 32}
+Seed set to 1001
+deepar 21: CRPS=0.6955  ajuste=90s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 60, 'hidden_size': 80, 'num_layers': 3, 'dropout': 0.1, 'lr': 0.001, 'epocas': 50, 'batch_size': 128}
+Seed set to 1001
+deepar 24: CRPS=0.8521  ajuste=95s  {'trayectorias': 1000, 'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 20, 'num_layers': 3, 'dropout': 0.0, 'lr': 0.001, 'epocas': 50, 'batch_size': 128}
+deepar: 22/24 configuraciones listas; falta(n) otra(s) parte(s)

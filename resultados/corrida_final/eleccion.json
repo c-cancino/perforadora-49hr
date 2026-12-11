@@ -1,0 +1,173 @@
+{
+  "arima": {
+    "corrida": "corrida_1",
+    "crps_validacion": 0.3835200015631423,
+    "config": {
+      "p_max": 3,
+      "d_max": 1,
+      "q_max": 2
+    },
+    "candidatas": {
+      "corrida_1": {
+        "crps_validacion": 0.3835200015631423,
+        "config": {
+          "p_max": 3,
+          "d_max": 1,
+          "q_max": 2
+        }
+      },
+      "corrida_2": {
+        "crps_validacion": 0.3835200015631423,
+        "config": {
+          "p_max": 3,
+          "d_max": 1,
+          "q_max": 2
+        }
+      }
+    }
+  },
+  "reglas": {
+    "corrida": "corrida_1",
+    "crps_validacion": 0.46416581123073336,
+    "config": {
+      "W": 120
+    },
+    "candidatas": {
+      "corrida_1": {
+        "crps_validacion": 0.46416581123073336,
+        "config": {
+          "W": 120
+        }
+      },
+      "corrida_2": {
+        "crps_validacion": 0.46416581123073336,
+        "config": {
+          "W": 120
+        }
+      }
+    }
+  },
+  "deepar": {
+    "corrida": "corrida_1",
+    "crps_validacion": 0.4152083036947585,
+    "config": {
+      "trayectorias": 1000,
+      "batch_size": 64,
+      "lotes_por_epoca": 50,
+      "epocas": 40,
+      "contexto": 60,
+      "hidden_size": 40,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "lr": 0.0003
+    },
+    "candidatas": {
+      "corrida_1": {
+        "crps_validacion": 0.4152083036947585,
+        "config": {
+          "trayectorias": 1000,
+          "batch_size": 64,
+          "lotes_por_epoca": 50,
+          "epocas": 40,
+          "contexto": 60,
+          "hidden_size": 40,
+          "num_layers": 1,
+          "dropout": 0.0,
+          "lr": 0.0003
+        }
+      },
+      "corrida_2": {
+        "crps_validacion": 0.42393653989544444,
+        "config": {
+          "trayectorias": 1000,
+          "lotes_por_epoca": 100,
+          "contexto": 60,
+          "hidden_size": 40,
+          "num_layers": 2,
+          "dropout": 0.1,
+          "lr": 0.0001,
+          "epocas": 50,
+          "batch_size": 32
+        }
+      }
+    }
+  },
+  "tft": {
+    "corrida": "corrida_2",
+    "crps_validacion": 0.381921549939105,
+    "config": {
+      "lotes_por_epoca": 100,
+      "contexto": 120,
+      "hidden_size": 64,
+      "heads": 1,
+      "hidden_continuous_size": 32,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "epocas": 50,
+      "batch_size": 128
+    },
+    "candidatas": {
+      "corrida_1": {
+        "crps_validacion": 0.3834213531430106,
+        "config": {
+          "batch_size": 64,
+          "lotes_por_epoca": 50,
+          "epocas": 40,
+          "contexto": 30,
+          "hidden_size": 32,
+          "heads": 1,
+          "hidden_continuous_size": 16,
+          "dropout": 0.1,
+          "lr": 0.001
+        }
+      },
+      "corrida_2": {
+        "crps_validacion": 0.381921549939105,
+        "config": {
+          "lotes_por_epoca": 100,
+          "contexto": 120,
+          "hidden_size": 64,
+          "heads": 1,
+          "hidden_continuous_size": 32,
+          "dropout": 0.1,
+          "lr": 0.0001,
+          "epocas": 50,
+          "batch_size": 128
+        }
+      }
+    }
+  },
+  "chronos2": {
+    "corrida": "corrida_2",
+    "crps_validacion": 0.38890953914137516,
+    "config": {
+      "contexto": 512,
+      "lr": 3e-05,
+      "pasos": 2000,
+      "batch_size": 64,
+      "modo": "lora"
+    },
+    "candidatas": {
+      "corrida_1": {
+        "crps_validacion": 0.39222446103662095,
+        "config": {
+          "batch_size": 64,
+          "modo": "full",
+          "contexto": 60,
+          "lr": 1e-06,
+          "pasos": 1000
+        }
+      },
+      "corrida_2": {
+        "crps_validacion": 0.38890953914137516,
+        "config": {
+          "contexto": 512,
+          "lr": 3e-05,
+          "pasos": 2000,
+          "batch_size": 64,
+          "modo": "lora"
+        }
+      }
+    }
+  }
+}

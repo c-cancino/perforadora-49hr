@@ -1,0 +1,44 @@
+{
+  "etapa": "v2_e6_tft_r05",
+  "fecha": "20261210-225057",
+  "commit": "7bccea3b363ba1d8d4b56d6de7a3ce9ad3b9ec67",
+  "entorno": {
+    "python": "3.11.18",
+    "plataforma": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "configuracion": {
+    "lotes_por_epoca": 100,
+    "contexto": 120,
+    "hidden_size": 64,
+    "heads": 1,
+    "hidden_continuous_size": 32,
+    "dropout": 0.1,
+    "lr": 0.0001,
+    "epocas": 50,
+    "batch_size": 128
+  },
+  "resultados": {
+    "conjunto": 5,
+    "semilla": 1005,
+    "seg_ajuste": 227.0,
+    "seg_pronostico": {
+      "base": 1.0,
+      "deriva_mitad": 1.0,
+      "ruido_doble": 1.0
+    },
+    "detalle": {
+      "lotes_por_epoca": 100,
+      "contexto": 120,
+      "hidden_size": 64,
+      "heads": 1,
+      "hidden_continuous_size": 32,
+      "dropout": 0.1,
+      "lr": 0.0001,
+      "epocas": 50,
+      "batch_size": 128
+    }
+  }
+}

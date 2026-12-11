@@ -1,4 +1,8 @@
-# Resultados
+# Resultados (corrida 1)
+
+> **Los resultados principales son los de la corrida final:** ver
+> [`corrida_final/RESULTADOS.md`](corrida_final/RESULTADOS.md). Este archivo
+> documenta la corrida 1 (8 configuraciones por modelo).
 
 Ejecución completa del protocolo del capítulo 4: 10 conjuntos de datos, 5
 modelos (ARIMA, DeepAR, TFT, Chronos-2 y reglas determinísticas), 3 escenarios

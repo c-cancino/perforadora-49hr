@@ -1,0 +1,14 @@
+{
+  "elegida": {
+    "config": {
+      "contexto": 512,
+      "lr": 3e-05,
+      "pasos": 2000,
+      "batch_size": 64,
+      "modo": "lora"
+    },
+    "crps_validacion": 0.38890953914137516,
+    "corrida": "corrida_2"
+  },
+  "todas": []
+}

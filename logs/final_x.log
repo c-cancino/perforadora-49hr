@@ -1,0 +1,38 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2948.31it/s]
+X1 contexto 30 listo
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  96%|█████████▋| 164/170 [00:00<00:00, 1639.08it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1630.05it/s]
+X1 contexto 60 listo
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2216.57it/s]
+X1 contexto 120 listo
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2370.24it/s]
+X1 contexto 512 listo
+X2 arima r=1 21s
+X2 arima r=2 19s
+X2 arima r=3 18s
+X2 arima r=4 18s
+X2 arima r=5 19s
+X2 arima r=6 18s
+X2 arima r=7 19s
+X2 arima r=8 20s
+X2 arima r=9 18s
+X2 arima r=10 19s
+Seed set to 1001
+X2 deepar r=1 14s
+Seed set to 1002
+X2 deepar r=2 13s
+Seed set to 1003
+X2 deepar r=3 13s
+Seed set to 1004
+X2 deepar r=4 13s
+Seed set to 1005
+X2 deepar r=5 13s
+Seed set to 1006
+X2 deepar r=6 13s
+Seed set to 1007
+X2 deepar r=7 15s
+Seed set to 1008
+X2 deepar r=8 13s
+Seed set to 1009
+X2 deepar r=9 13s
+Seed set to 1010

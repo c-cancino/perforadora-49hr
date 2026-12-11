@@ -1,0 +1,13 @@
+Seed set to 1001
+tft 2: CRPS=0.6057  ajuste=744s  {'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 128, 'heads': 1, 'hidden_continuous_size': 8, 'dropout': 0.2, 'lr': 0.003, 'epocas': 100, 'batch_size': 128}
+Seed set to 1001
+tft 6: CRPS=0.4388  ajuste=2045s  {'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 32, 'heads': 4, 'hidden_continuous_size': 8, 'dropout': 0.0, 'lr': 0.0003, 'epocas': 200, 'batch_size': 32}
+Seed set to 1001
+tft 10: CRPS=0.4643  ajuste=389s  {'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 128, 'heads': 2, 'hidden_continuous_size': 32, 'dropout': 0.2, 'lr': 0.001, 'epocas': 100, 'batch_size': 32}
+Seed set to 1001
+tft 14: CRPS=0.6007  ajuste=463s  {'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 128, 'heads': 1, 'hidden_continuous_size': 32, 'dropout': 0.3, 'lr': 0.001, 'epocas': 100, 'batch_size': 64}
+Seed set to 1001
+tft 18: CRPS=0.3835  ajuste=258s  {'lotes_por_epoca': 100, 'contexto': 30, 'hidden_size': 16, 'heads': 2, 'hidden_continuous_size': 8, 'dropout': 0.3, 'lr': 0.0003, 'epocas': 100, 'batch_size': 64}
+Seed set to 1001
+tft 22: CRPS=0.4012  ajuste=97s  {'lotes_por_epoca': 100, 'contexto': 120, 'hidden_size': 16, 'heads': 2, 'hidden_continuous_size': 32, 'dropout': 0.0, 'lr': 0.003, 'epocas': 50, 'batch_size': 128}
+tft: 22/24 configuraciones listas; falta(n) otra(s) parte(s)

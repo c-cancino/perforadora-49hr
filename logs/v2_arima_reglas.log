@@ -1,0 +1,26 @@
+arima 1: CRPS=0.3835  ajuste=33s  {'p_max': 3, 'd_max': 1, 'q_max': 2}
+==> arima: elegida {'p_max': 3, 'd_max': 1, 'q_max': 2} (CRPS 0.3835)
+reglas 1: CRPS=0.4797  ajuste=0s  {'W': 30}
+reglas 2: CRPS=0.4701  ajuste=0s  {'W': 60}
+reglas 3: CRPS=0.4642  ajuste=0s  {'W': 120}
+==> reglas: elegida {'W': 120} (CRPS 0.4642)
+arima r=1: ajuste 34s, pronóstico 0s
+arima r=2: ajuste 36s, pronóstico 0s
+arima r=3: ajuste 31s, pronóstico 0s
+arima r=4: ajuste 31s, pronóstico 0s
+arima r=5: ajuste 31s, pronóstico 0s
+arima r=6: ajuste 30s, pronóstico 0s
+arima r=7: ajuste 31s, pronóstico 0s
+arima r=8: ajuste 31s, pronóstico 0s
+arima r=9: ajuste 21s, pronóstico 0s
+arima r=10: ajuste 23s, pronóstico 0s
+reglas r=1: ajuste 0s, pronóstico 0s
+reglas r=2: ajuste 0s, pronóstico 0s
+reglas r=3: ajuste 0s, pronóstico 0s
+reglas r=4: ajuste 0s, pronóstico 0s
+reglas r=5: ajuste 0s, pronóstico 0s
+reglas r=6: ajuste 0s, pronóstico 0s
+reglas r=7: ajuste 0s, pronóstico 0s
+reglas r=8: ajuste 0s, pronóstico 0s
+reglas r=9: ajuste 0s, pronóstico 0s
+reglas r=10: ajuste 0s, pronóstico 0s
