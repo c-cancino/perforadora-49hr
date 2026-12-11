@@ -95,4 +95,5 @@ informe están en [`docs/decisiones_implementacion.md`](docs/decisiones_implemen
 
 ## Equipo
 
-Proyecto grupal del curso; profesor Michael Miranda.
+Proyecto grupal del curso, desarrollado por David Alvear Luengo, Claudia Cancino Quiroz y
+Francisco Provoste Candia; profesor Michael Miranda.

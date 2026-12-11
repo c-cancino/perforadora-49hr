@@ -11,6 +11,7 @@ X3. Reglas de alerta alternativas sobre los pronósticos ya guardados:
 Uso: python x_exploratorios.py [x1] [x2] [x3] [resumen]
 """
 import json
+import os
 import sys
 import time
 
@@ -99,9 +100,13 @@ if "x1" in pasos:
 
 # ----------------------------------------------------------------- X2 -----
 if "x2" in pasos:
-    for nombre in ["arima", "deepar", "tft", "chronos2", "reglas"]:
+    # Paralelo: X2_MODELOS=tft,chronos2 y PARTE=k/n (conjuntos r con (r - 1) % n == k).
+    k_parte, n_partes = map(int, os.environ.get("PARTE", "0/1").split("/"))
+    for nombre in os.environ.get("X2_MODELOS", "arima,deepar,tft,chronos2,reglas").split(","):
         cfg = elegida(nombre)
         for r in range(1, R + 1):
+            if (r - 1) % n_partes != k_parte:
+                continue
             ruta = PRON / "ruido_doble" / f"{nombre}_reentrenado" / f"conjunto_{r:02d}.npz"
             if ruta.exists():
                 continue
