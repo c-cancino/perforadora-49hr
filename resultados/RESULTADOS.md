@@ -149,3 +149,86 @@ el F1 solo se interpretan de forma comparativa. Los hiperparámetros se eligiero
 en un solo conjunto. McNemar supone fallas independientes; por eso cada
 diferencia se acompaña del intervalo bootstrap por conjuntos, y ambas
 condiciones se cumplen en las tres comparaciones principales.
+
+---
+
+# Análisis exploratorios (no confirmatorios)
+
+Definidos **después** de ver los resultados principales, por lo que no
+reemplazan ni modifican el contraste de la hipótesis: sirven para interpretar
+los resultados y proponer trabajo futuro. Script: `scripts/x_exploratorios.py`;
+tabla completa: `exploratorio/resumen_exploratorio.csv`. Mismas semillas, mismos
+datos y mismo simulador congelado.
+
+## X1. Chronos-2 sin ajuste fino (zero-shot)
+
+| Variante | TFN | Falsas alarmas/mes | Cobertura 98 % |
+|---|---|---|---|
+| Chronos-2 ajustado (principal, contexto 60) | 0,750 | 0,30 | 0,980 |
+| Zero-shot, contexto 30 | 0,967 | 0,00 | 0,986 |
+| Zero-shot, contexto 60 | 0,817 | 0,20 | 0,980 |
+| Zero-shot, contexto 120 | 0,700 | 0,20 | 0,979 |
+| Zero-shot, contexto 512 | 0,683 | 0,35 | 0,979 |
+| ARIMA (referencia) | 0,383 | 1,90 | 0,975 |
+
+Con más historia de contexto Chronos-2 detecta algo mejor, porque se adapta
+menos a la deriva reciente, pero todas las variantes siguen por encima de ARIMA
+(diferencia de +30 a +58 pp; `exploratorio/x1_vs_arima.csv`). El mal desempeño
+de Chronos-2 **no se debe al ajuste fino ni a un contexto mal elegido**: es
+propio de usar un modelo que se adapta tan rápido a la historia reciente para
+detectar derivas por residuos.
+
+## X2. Ruido doble con modelos reentrenados
+
+| Modelo | Sin reentrenar: TFN / FA mes / cobertura | Reentrenado: TFN / FA mes / cobertura |
+|---|---|---|
+| ARIMA | 0,033 / 45,1 / 0,757 | 0,667 / 1,1 / 0,977 |
+| DeepAR | 0,000 / 64,3 / 0,724 | 0,300 / 13,5 / 0,916 |
+| TFT | 0,000 / 54,6 / 0,744 | 0,717 / 0,6 / 0,978 |
+| Chronos-2 | 0,900 / 0,5 / 0,978 | 0,867 / 0,2 / 0,980 |
+| Reglas | 0,467 / 3,6 / 0,980 | 0,467 / 3,6 / 0,980 |
+
+Al reentrenar con el ruido real del escenario, los intervalos recuperan la
+calibración (cobertura ≈0,98) y las falsas alarmas vuelven a niveles útiles.
+Con el doble de ruido la deriva es más difícil de distinguir y todos detectan
+menos. La ventaja de TFT sobre ARIMA desaparece (0,717 frente a 0,667), y
+DeepAR mantiene la menor TFN, de nuevo con muchas falsas alarmas. **La
+ventaja de los modelos multivariados depende del nivel de ruido**, lo que
+delimita la conclusión principal (objetivo 5).
+
+## X3. Reglas de alerta alternativas
+
+![compromiso](exploratorio/x3_compromiso_reglas_alerta.png)
+
+Cada curva une los cinco resultados de un modelo con distintas reglas de alerta
+(intervalo del 90 % o del 98 %; persistencia 1, 2 o 3). El círculo negro es la
+regla principal. Comparar en la misma curva permite ver los modelos **con el
+mismo nivel de falsas alarmas**:
+
+- **TFT** queda por debajo de ARIMA en toda la zona de pocas falsas alarmas
+  (menos de ≈5 por mes): su ventaja **no depende de la regla de alerta**.
+- **DeepAR** queda a la derecha de ARIMA: con el mismo número de falsas
+  alarmas, ARIMA detecta igual o más (por ejemplo, ARIMA con 90 % y
+  persistencia 2 tiene TFN 0,033 con 10,9 falsas alarmas/mes, frente a 0,167 con
+  10,8 de DeepAR en la regla principal). La ventaja de DeepAR en el contraste
+  principal se explica sobre todo por sus intervalos más estrechos (cobertura
+  0,937).
+- **Chronos-2** solo alcanza TFN bajas con reglas más sensibles (0,15 con 10
+  falsas alarmas/mes), sin superar a ARIMA con el mismo número de falsas alarmas.
+- Las **reglas determinísticas** tienen el mejor compromiso en todo el rango.
+
+## Síntesis para la discusión
+
+1. La hipótesis se apoya para TFT de la forma más sólida: menos falsos
+   negativos que ARIMA con las mismas falsas alarmas y con cualquier regla de
+   alerta, en el escenario base y con la mitad de la deriva.
+2. Para DeepAR se apoya estadísticamente, pero su ventaja se debe en buena
+   parte a la calibración de sus intervalos y no a una mejor detección a igual
+   costo.
+3. Para Chronos-2 se rechaza en todas las variantes. Un modelo fundacional que
+   pronostica muy bien no es, por eso, un buen detector de derivas por residuos.
+4. Una regla estadística simple con ventana larga compite con todos los
+   modelos, lo que concuerda con los trabajos en que ARIMA o modelos simples
+   igualaron a modelos complejos (Abdallah et al., 2022; Calisir, 2026).
+5. Las conclusiones dependen del nivel de ruido del simulador (X2): con el doble
+   de ruido, la ventaja de TFT desaparece.

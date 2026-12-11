@@ -62,7 +62,7 @@ src/perforadora/
   evaluacion.py           regla de alerta, reglas de conteo, CRPS, cobertura y nitidez
   estadistica.py          McNemar, Holm y bootstrap por conjuntos
   registro.py             bitácora de corridas (configuración + commit + resultados)
-scripts/                  una etapa del procedimiento por script (E2 a E7)
+scripts/                  una etapa del procedimiento por script (E2 a E7) y x_exploratorios.py
 tests/                    pruebas del simulador y del instrumento de evaluación
 datos/                    conjuntos generados (base, deriva_mitad, ruido_doble) + manifiesto con hashes
 resultados/
