@@ -4,8 +4,10 @@ un paso de validación y prueba en el escenario base y en los dos escenarios de
 sensibilidad (con el mismo modelo ajustado, sin reentrenar).
 
 Uso: python e6_ejecutar.py [modelo ...]   (retoma lo que falte; no sobrescribe)
+Paralelo: PARTE=k/n procesa solo los conjuntos r con (r - 1) % n == k.
 """
 import json
+import os
 import sys
 import time
 
@@ -25,7 +27,10 @@ ESCENARIOS = list(sim["escenarios"])
 
 for nombre in sys.argv[1:] or ["arima", "reglas", "deepar", "tft", "chronos2"]:
     cfg = json.loads((RES / "e5_busqueda" / f"{nombre}.json").read_text())["elegida"]["config"]
+    k_parte, n_partes = map(int, os.environ.get("PARTE", "0/1").split("/"))
     for r in range(1, R + 1):
+        if (r - 1) % n_partes != k_parte:
+            continue
         destino = {e: RES / "pronosticos" / e / nombre / f"conjunto_{r:02d}.npz" for e in ESCENARIOS}
         if all(d.exists() for d in destino.values()):
             continue

@@ -4,6 +4,9 @@ conjunto y con el CRPS de los arranques sanos de validación. Las reglas eligen 
 con el mismo criterio. El tramo de prueba no se toca.
 
 Uso: python e5_buscar_hiperparametros.py [modelo ...]
+Paralelo: PARTE=k/n evalúa solo las configuraciones i con i % n == k. Cada
+configuración se guarda en parciales/ y no se repite; la elección se hace
+cuando están todas (las partes se reparten el trabajo, no cambian el resultado).
 """
 import itertools
 import json
@@ -46,16 +49,29 @@ def configuraciones(nombre):
 
 
 for nombre in sys.argv[1:] or ["arima", "reglas", "deepar", "tft", "chronos2"]:
-    filas = []
-    for i, cfg in enumerate(configuraciones(nombre)):
+    import os
+    k, n_partes = map(int, os.environ.get("PARTE", "0/1").split("/"))
+    parciales = SALIDA / "parciales"
+    parciales.mkdir(exist_ok=True)
+    todas_cfg = configuraciones(nombre)
+    for i, cfg in enumerate(todas_cfg):
+        f_parcial = parciales / f"{nombre}_{i:02d}.json"
+        if i % n_partes != k or f_parcial.exists():
+            continue
         t0 = time.time()
         m = MODELOS[nombre](cfg, semilla=semilla_ent).ajustar(prep)
         t_aj = time.time() - t0
         q = pronosticar(m, prep, prep.i_val, prep.i_prueba)
         crps = float(crps_cuantiles(y_val[sano_val], q[sano_val]).mean())
-        filas.append({"config": cfg, "crps_validacion": crps, "seg_ajuste": round(t_aj, 1),
-                      "seg_total": round(time.time() - t0, 1), "detalle": m.descripcion()})
+        f_parcial.write_text(json.dumps({"i": i, "config": cfg, "crps_validacion": crps, "seg_ajuste": round(t_aj, 1),
+                                         "seg_total": round(time.time() - t0, 1), "detalle": m.descripcion()},
+                                        ensure_ascii=False, default=str), encoding="utf-8")
         print(f"{nombre} {i + 1}: CRPS={crps:.4f}  ajuste={t_aj:.0f}s  {cfg}", flush=True)
+    filas = [json.loads((parciales / f"{nombre}_{i:02d}.json").read_text()) for i in range(len(todas_cfg))
+             if (parciales / f"{nombre}_{i:02d}.json").exists()]
+    if len(filas) < len(todas_cfg):
+        print(f"{nombre}: {len(filas)}/{len(todas_cfg)} configuraciones listas; falta(n) otra(s) parte(s)", flush=True)
+        continue
     mejor = min(filas, key=lambda f: f["crps_validacion"])
     (SALIDA / f"{nombre}.json").write_text(json.dumps({"elegida": mejor, "todas": filas}, indent=2,
                                                       ensure_ascii=False, default=str), encoding="utf-8")

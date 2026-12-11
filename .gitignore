@@ -16,3 +16,9 @@ resultados/modelos/
 *.pdf
 *.bib
 informe*/
+
+# Presentaciones, guiones y textos de entrega: no se versionan
+presentacion/
+scripts/p_datos_presentacion.py
+*.pptx
+*.docx
